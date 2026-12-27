@@ -1,0 +1,316 @@
+zone,tech,year,unit,capacity_min,capacity_max
+Thailand,Geothermal,2030,MW,0,inf
+Thailand,Geothermal,2040,MW,0,inf
+Thailand,Geothermal,2050,MW,0,inf
+Thailand,Coal,2030,MW,0,inf
+Thailand,Coal,2040,MW,0,inf
+Thailand,Coal,2050,MW,0,inf
+Thailand,Gas,2030,MW,0,inf
+Thailand,Gas,2040,MW,0,inf
+Thailand,Gas,2050,MW,0,inf
+Thailand,Bioenergy,2030,MW,0,inf
+Thailand,Bioenergy,2040,MW,0,inf
+Thailand,Bioenergy,2050,MW,0,inf
+Thailand,SolarPV,2030,MW,0,inf
+Thailand,SolarPV,2040,MW,0,inf
+Thailand,SolarPV,2050,MW,0,inf
+Thailand,OnshoreWind,2030,MW,0,inf
+Thailand,OnshoreWind,2040,MW,0,inf
+Thailand,OnshoreWind,2050,MW,0,inf
+Thailand,1-hour Battery,2030,MW,0,inf
+Thailand,1-hour Battery,2040,MW,0,inf
+Thailand,1-hour Battery,2050,MW,0,inf
+Thailand,2-hour Battery,2030,MW,0,inf
+Thailand,2-hour Battery,2040,MW,0,inf
+Thailand,2-hour Battery,2050,MW,0,inf
+Thailand,4-hour Battery,2030,MW,0,inf
+Thailand,4-hour Battery,2040,MW,0,inf
+Thailand,4-hour Battery,2050,MW,0,inf
+Thailand,18-hour CL THA AA,2030,MW,0,inf
+Thailand,18-hour CL THA AA,2040,MW,0,inf
+Thailand,18-hour CL THA AA,2050,MW,0,inf
+Thailand,18-hour CL THA A,2030,MW,0,inf
+Thailand,18-hour CL THA A,2040,MW,0,inf
+Thailand,18-hour CL THA A,2050,MW,0,inf
+Thailand,50-hour CL THA AA,2030,MW,0,inf
+Thailand,50-hour CL THA AA,2040,MW,0,inf
+Thailand,50-hour CL THA AA,2050,MW,0,inf
+Thailand,50-hour CL THA A,2030,MW,0,inf
+Thailand,50-hour CL THA A,2040,MW,0,inf
+Thailand,50-hour CL THA A,2050,MW,0,inf
+Thailand,18-hour OL THA AAA,2030,MW,0,inf
+Thailand,18-hour OL THA AAA,2040,MW,0,inf
+Thailand,18-hour OL THA AAA,2050,MW,0,inf
+Thailand,18-hour OL THA AA,2030,MW,0,inf
+Thailand,18-hour OL THA AA,2040,MW,0,inf
+Thailand,18-hour OL THA AA,2050,MW,0,inf
+Thailand,18-hour OL THA A,2030,MW,0,inf
+Thailand,18-hour OL THA A,2040,MW,0,inf
+Thailand,18-hour OL THA A,2050,MW,0,inf
+Thailand,50-hour OL THA AAA,2030,MW,0,inf
+Thailand,50-hour OL THA AAA,2040,MW,0,inf
+Thailand,50-hour OL THA AAA,2050,MW,0,inf
+Thailand,50-hour OL THA AA,2030,MW,0,inf
+Thailand,50-hour OL THA AA,2040,MW,0,inf
+Thailand,50-hour OL THA AA,2050,MW,0,inf
+Thailand,50-hour OL THA A,2030,MW,0,inf
+Thailand,50-hour OL THA A,2040,MW,0,inf
+Thailand,50-hour OL THA A,2050,MW,0,inf
+Thailand,200-hour OL THA AAA,2030,MW,0,inf
+Thailand,200-hour OL THA AAA,2040,MW,0,inf
+Thailand,200-hour OL THA AAA,2050,MW,0,inf
+Thailand,200-hour OL THA AA,2030,MW,0,inf
+Thailand,200-hour OL THA AA,2040,MW,0,inf
+Thailand,200-hour OL THA AA,2050,MW,0,inf
+Thailand,200-hour OL THA A,2030,MW,0,inf
+Thailand,200-hour OL THA A,2040,MW,0,inf
+Thailand,200-hour OL THA A,2050,MW,0,inf
+Vietnam,Coal,2030,MW,0,inf
+Vietnam,Coal,2040,MW,0,inf
+Vietnam,Coal,2050,MW,0,inf
+Vietnam,Gas,2030,MW,0,inf
+Vietnam,Gas,2040,MW,0,inf
+Vietnam,Gas,2050,MW,0,inf
+Vietnam,Bioenergy,2030,MW,0,inf
+Vietnam,Bioenergy,2040,MW,0,inf
+Vietnam,Bioenergy,2050,MW,0,inf
+Vietnam,SolarPV,2030,MW,0,inf
+Vietnam,SolarPV,2040,MW,0,inf
+Vietnam,SolarPV,2050,MW,0,inf
+Vietnam,OnshoreWind,2030,MW,0,inf
+Vietnam,OnshoreWind,2040,MW,0,inf
+Vietnam,OnshoreWind,2050,MW,0,inf
+Vietnam,1-hour Battery,2030,MW,0,inf
+Vietnam,1-hour Battery,2040,MW,0,inf
+Vietnam,1-hour Battery,2050,MW,0,inf
+Vietnam,2-hour Battery,2030,MW,0,inf
+Vietnam,2-hour Battery,2040,MW,0,inf
+Vietnam,2-hour Battery,2050,MW,0,inf
+Vietnam,4-hour Battery,2030,MW,0,inf
+Vietnam,4-hour Battery,2040,MW,0,inf
+Vietnam,4-hour Battery,2050,MW,0,inf
+Vietnam,OffshoreWind_Fixed,2030,MW,0,inf
+Vietnam,OffshoreWind_Fixed,2040,MW,0,inf
+Vietnam,OffshoreWind_Fixed,2050,MW,0,inf
+Vietnam,OffshoreWind_Floating,2030,MW,0,inf
+Vietnam,OffshoreWind_Floating,2040,MW,0,inf
+Vietnam,OffshoreWind_Floating,2050,MW,0,inf
+Vietnam,6-hour CL VNM A,2030,MW,0,inf
+Vietnam,6-hour CL VNM A,2040,MW,0,inf
+Vietnam,6-hour CL VNM A,2050,MW,0,inf
+Vietnam,18-hour CL VNM AA,2030,MW,0,inf
+Vietnam,18-hour CL VNM AA,2040,MW,0,inf
+Vietnam,18-hour CL VNM AA,2050,MW,0,inf
+Vietnam,18-hour CL VNM A,2030,MW,0,inf
+Vietnam,18-hour CL VNM A,2040,MW,0,inf
+Vietnam,18-hour CL VNM A,2050,MW,0,inf
+Vietnam,50-hour CL VNM AAA,2030,MW,0,inf
+Vietnam,50-hour CL VNM AAA,2040,MW,0,inf
+Vietnam,50-hour CL VNM AAA,2050,MW,0,inf
+Vietnam,50-hour CL VNM AA,2030,MW,0,inf
+Vietnam,50-hour CL VNM AA,2040,MW,0,inf
+Vietnam,50-hour CL VNM AA,2050,MW,0,inf
+Vietnam,50-hour CL VNM A,2030,MW,0,inf
+Vietnam,50-hour CL VNM A,2040,MW,0,inf
+Vietnam,50-hour CL VNM A,2050,MW,0,inf
+Vietnam,200-hour CL VNM AAA,2030,MW,0,inf
+Vietnam,200-hour CL VNM AAA,2040,MW,0,inf
+Vietnam,200-hour CL VNM AAA,2050,MW,0,inf
+Vietnam,200-hour CL VNM AA,2030,MW,0,inf
+Vietnam,200-hour CL VNM AA,2040,MW,0,inf
+Vietnam,200-hour CL VNM AA,2050,MW,0,inf
+Vietnam,18-hour OL VNM AAA,2030,MW,0,inf
+Vietnam,18-hour OL VNM AAA,2040,MW,0,inf
+Vietnam,18-hour OL VNM AAA,2050,MW,0,inf
+Vietnam,18-hour OL VNM AA,2030,MW,0,inf
+Vietnam,18-hour OL VNM AA,2040,MW,0,inf
+Vietnam,18-hour OL VNM AA,2050,MW,0,inf
+Vietnam,18-hour OL VNM A,2030,MW,0,inf
+Vietnam,18-hour OL VNM A,2040,MW,0,inf
+Vietnam,18-hour OL VNM A,2050,MW,0,inf
+Vietnam,50-hour OL VNM AAA,2030,MW,0,inf
+Vietnam,50-hour OL VNM AAA,2040,MW,0,inf
+Vietnam,50-hour OL VNM AAA,2050,MW,0,inf
+Vietnam,50-hour OL VNM AA,2030,MW,0,inf
+Vietnam,50-hour OL VNM AA,2040,MW,0,inf
+Vietnam,50-hour OL VNM AA,2050,MW,0,inf
+Vietnam,50-hour OL VNM A,2030,MW,0,inf
+Vietnam,50-hour OL VNM A,2040,MW,0,inf
+Vietnam,50-hour OL VNM A,2050,MW,0,inf
+Vietnam,200-hour OL VNM AAA,2030,MW,0,inf
+Vietnam,200-hour OL VNM AAA,2040,MW,0,inf
+Vietnam,200-hour OL VNM AAA,2050,MW,0,inf
+Vietnam,200-hour OL VNM AA,2030,MW,0,inf
+Vietnam,200-hour OL VNM AA,2040,MW,0,inf
+Vietnam,200-hour OL VNM AA,2050,MW,0,inf
+Vietnam,200-hour OL VNM A,2030,MW,0,inf
+Vietnam,200-hour OL VNM A,2040,MW,0,inf
+Vietnam,200-hour OL VNM A,2050,MW,0,inf
+Myanmar,Coal,2030,MW,0,inf
+Myanmar,Coal,2040,MW,0,inf
+Myanmar,Coal,2050,MW,0,inf
+Myanmar,Gas,2030,MW,0,inf
+Myanmar,Gas,2040,MW,0,inf
+Myanmar,Gas,2050,MW,0,inf
+Myanmar,Bioenergy,2030,MW,0,inf
+Myanmar,Bioenergy,2040,MW,0,inf
+Myanmar,Bioenergy,2050,MW,0,inf
+Myanmar,SolarPV,2030,MW,0,inf
+Myanmar,SolarPV,2040,MW,0,inf
+Myanmar,SolarPV,2050,MW,0,inf
+Myanmar,OnshoreWind,2030,MW,0,inf
+Myanmar,OnshoreWind,2040,MW,0,inf
+Myanmar,OnshoreWind,2050,MW,0,inf
+Myanmar,1-hour Battery,2030,MW,0,inf
+Myanmar,1-hour Battery,2040,MW,0,inf
+Myanmar,1-hour Battery,2050,MW,0,inf
+Myanmar,2-hour Battery,2030,MW,0,inf
+Myanmar,2-hour Battery,2040,MW,0,inf
+Myanmar,2-hour Battery,2050,MW,0,inf
+Myanmar,4-hour Battery,2030,MW,0,inf
+Myanmar,4-hour Battery,2040,MW,0,inf
+Myanmar,4-hour Battery,2050,MW,0,inf
+Myanmar,18-hour CL MMR AA,2030,MW,0,inf
+Myanmar,18-hour CL MMR AA,2040,MW,0,inf
+Myanmar,18-hour CL MMR AA,2050,MW,0,inf
+Myanmar,18-hour CL MMR A,2030,MW,0,inf
+Myanmar,18-hour CL MMR A,2040,MW,0,inf
+Myanmar,18-hour CL MMR A,2050,MW,0,inf
+Myanmar,50-hour CL MMR AAA,2030,MW,0,inf
+Myanmar,50-hour CL MMR AAA,2040,MW,0,inf
+Myanmar,50-hour CL MMR AAA,2050,MW,0,inf
+Myanmar,50-hour CL MMR AA,2030,MW,0,inf
+Myanmar,50-hour CL MMR AA,2040,MW,0,inf
+Myanmar,50-hour CL MMR AA,2050,MW,0,inf
+Myanmar,50-hour CL MMR A,2030,MW,0,inf
+Myanmar,50-hour CL MMR A,2040,MW,0,inf
+Myanmar,50-hour CL MMR A,2050,MW,0,inf
+Myanmar,200-hour CL MMR AAA,2030,MW,0,inf
+Myanmar,200-hour CL MMR AAA,2040,MW,0,inf
+Myanmar,200-hour CL MMR AAA,2050,MW,0,inf
+Myanmar,200-hour CL MMR AA,2030,MW,0,inf
+Myanmar,200-hour CL MMR AA,2040,MW,0,inf
+Myanmar,200-hour CL MMR AA,2050,MW,0,inf
+Myanmar,18-hour OL MMR AAA,2030,MW,0,inf
+Myanmar,18-hour OL MMR AAA,2040,MW,0,inf
+Myanmar,18-hour OL MMR AAA,2050,MW,0,inf
+Myanmar,18-hour OL MMR AA,2030,MW,0,inf
+Myanmar,18-hour OL MMR AA,2040,MW,0,inf
+Myanmar,18-hour OL MMR AA,2050,MW,0,inf
+Myanmar,18-hour OL MMR A,2030,MW,0,inf
+Myanmar,18-hour OL MMR A,2040,MW,0,inf
+Myanmar,18-hour OL MMR A,2050,MW,0,inf
+Myanmar,50-hour OL MMR AAA,2030,MW,0,inf
+Myanmar,50-hour OL MMR AAA,2040,MW,0,inf
+Myanmar,50-hour OL MMR AAA,2050,MW,0,inf
+Myanmar,50-hour OL MMR AA,2030,MW,0,inf
+Myanmar,50-hour OL MMR AA,2040,MW,0,inf
+Myanmar,50-hour OL MMR AA,2050,MW,0,inf
+Myanmar,50-hour OL MMR A,2030,MW,0,inf
+Myanmar,50-hour OL MMR A,2040,MW,0,inf
+Myanmar,50-hour OL MMR A,2050,MW,0,inf
+Myanmar,200-hour OL MMR AAA,2030,MW,0,inf
+Myanmar,200-hour OL MMR AAA,2040,MW,0,inf
+Myanmar,200-hour OL MMR AAA,2050,MW,0,inf
+Myanmar,200-hour OL MMR AA,2030,MW,0,inf
+Myanmar,200-hour OL MMR AA,2040,MW,0,inf
+Myanmar,200-hour OL MMR AA,2050,MW,0,inf
+Myanmar,200-hour OL MMR A,2030,MW,0,inf
+Myanmar,200-hour OL MMR A,2040,MW,0,inf
+Myanmar,200-hour OL MMR A,2050,MW,0,inf
+Cambodia,Coal,2030,MW,0,inf
+Cambodia,Coal,2040,MW,0,inf
+Cambodia,Coal,2050,MW,0,inf
+Cambodia,Gas,2030,MW,0,inf
+Cambodia,Gas,2040,MW,0,inf
+Cambodia,Gas,2050,MW,0,inf
+Cambodia,Bioenergy,2030,MW,0,inf
+Cambodia,Bioenergy,2040,MW,0,inf
+Cambodia,Bioenergy,2050,MW,0,inf
+Cambodia,SolarPV,2030,MW,0,inf
+Cambodia,SolarPV,2040,MW,0,inf
+Cambodia,SolarPV,2050,MW,0,inf
+Cambodia,OnshoreWind,2030,MW,0,inf
+Cambodia,OnshoreWind,2040,MW,0,inf
+Cambodia,OnshoreWind,2050,MW,0,inf
+Cambodia,1-hour Battery,2030,MW,0,inf
+Cambodia,1-hour Battery,2040,MW,0,inf
+Cambodia,1-hour Battery,2050,MW,0,inf
+Cambodia,2-hour Battery,2030,MW,0,inf
+Cambodia,2-hour Battery,2040,MW,0,inf
+Cambodia,2-hour Battery,2050,MW,0,inf
+Cambodia,4-hour Battery,2030,MW,0,inf
+Cambodia,4-hour Battery,2040,MW,0,inf
+Cambodia,4-hour Battery,2050,MW,0,inf
+Laos,Coal,2030,MW,0,inf
+Laos,Coal,2040,MW,0,inf
+Laos,Coal,2050,MW,0,inf
+Laos,Gas,2030,MW,0,inf
+Laos,Gas,2040,MW,0,inf
+Laos,Gas,2050,MW,0,inf
+Laos,Bioenergy,2030,MW,0,inf
+Laos,Bioenergy,2040,MW,0,inf
+Laos,Bioenergy,2050,MW,0,inf
+Laos,SolarPV,2030,MW,0,inf
+Laos,SolarPV,2040,MW,0,inf
+Laos,SolarPV,2050,MW,0,inf
+Laos,OnshoreWind,2030,MW,0,inf
+Laos,OnshoreWind,2040,MW,0,inf
+Laos,OnshoreWind,2050,MW,0,inf
+Laos,1-hour Battery,2030,MW,0,inf
+Laos,1-hour Battery,2040,MW,0,inf
+Laos,1-hour Battery,2050,MW,0,inf
+Laos,2-hour Battery,2030,MW,0,inf
+Laos,2-hour Battery,2040,MW,0,inf
+Laos,2-hour Battery,2050,MW,0,inf
+Laos,4-hour Battery,2030,MW,0,inf
+Laos,4-hour Battery,2040,MW,0,inf
+Laos,4-hour Battery,2050,MW,0,inf
+Laos,18-hour CL LAO AA,2030,MW,0,inf
+Laos,18-hour CL LAO AA,2040,MW,0,inf
+Laos,18-hour CL LAO AA,2050,MW,0,inf
+Laos,18-hour CL LAO A,2030,MW,0,inf
+Laos,18-hour CL LAO A,2040,MW,0,inf
+Laos,18-hour CL LAO A,2050,MW,0,inf
+Laos,50-hour CL LAO AAA,2030,MW,0,inf
+Laos,50-hour CL LAO AAA,2040,MW,0,inf
+Laos,50-hour CL LAO AAA,2050,MW,0,inf
+Laos,50-hour CL LAO AA,2030,MW,0,inf
+Laos,50-hour CL LAO AA,2040,MW,0,inf
+Laos,50-hour CL LAO AA,2050,MW,0,inf
+Laos,50-hour CL LAO A,2030,MW,0,inf
+Laos,50-hour CL LAO A,2040,MW,0,inf
+Laos,50-hour CL LAO A,2050,MW,0,inf
+Laos,200-hour CL LAO AAA,2030,MW,0,inf
+Laos,200-hour CL LAO AAA,2040,MW,0,inf
+Laos,200-hour CL LAO AAA,2050,MW,0,inf
+Laos,200-hour CL LAO AA,2030,MW,0,inf
+Laos,200-hour CL LAO AA,2040,MW,0,inf
+Laos,200-hour CL LAO AA,2050,MW,0,inf
+Laos,18-hour OL LAO AAA,2030,MW,0,inf
+Laos,18-hour OL LAO AAA,2040,MW,0,inf
+Laos,18-hour OL LAO AAA,2050,MW,0,inf
+Laos,18-hour OL LAO AA,2030,MW,0,inf
+Laos,18-hour OL LAO AA,2040,MW,0,inf
+Laos,18-hour OL LAO AA,2050,MW,0,inf
+Laos,18-hour OL LAO A,2030,MW,0,inf
+Laos,18-hour OL LAO A,2040,MW,0,inf
+Laos,18-hour OL LAO A,2050,MW,0,inf
+Laos,50-hour OL LAO AAA,2030,MW,0,inf
+Laos,50-hour OL LAO AAA,2040,MW,0,inf
+Laos,50-hour OL LAO AAA,2050,MW,0,inf
+Laos,50-hour OL LAO AA,2030,MW,0,inf
+Laos,50-hour OL LAO AA,2040,MW,0,inf
+Laos,50-hour OL LAO AA,2050,MW,0,inf
+Laos,50-hour OL LAO A,2030,MW,0,inf
+Laos,50-hour OL LAO A,2040,MW,0,inf
+Laos,50-hour OL LAO A,2050,MW,0,inf
+Laos,200-hour OL LAO AAA,2030,MW,0,inf
+Laos,200-hour OL LAO AAA,2040,MW,0,inf
+Laos,200-hour OL LAO AAA,2050,MW,0,inf
+Laos,200-hour OL LAO AA,2030,MW,0,inf
+Laos,200-hour OL LAO AA,2040,MW,0,inf
+Laos,200-hour OL LAO AA,2050,MW,0,inf
+Laos,200-hour OL LAO A,2030,MW,0,inf
+Laos,200-hour OL LAO A,2040,MW,0,inf
+Laos,200-hour OL LAO A,2050,MW,0,inf

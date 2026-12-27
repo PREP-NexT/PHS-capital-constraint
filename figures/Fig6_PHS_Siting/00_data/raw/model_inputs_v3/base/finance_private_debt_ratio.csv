@@ -1,0 +1,172 @@
+tech,unit,value
+Hydro_1,fraction,0
+Hydro_2,fraction,0
+Hydro_5,fraction,0
+Hydro_8,fraction,0
+Hydro_17,fraction,0
+Hydro_19,fraction,0
+Hydro_26,fraction,0
+Hydro_27,fraction,0
+Hydro_30,fraction,0
+Hydro_35,fraction,0
+Hydro_37,fraction,0
+Hydro_38,fraction,0
+Hydro_41,fraction,0
+Hydro_46,fraction,0
+Hydro_50,fraction,0
+Hydro_71,fraction,0
+Hydro_81,fraction,0
+Hydro_99,fraction,0
+Hydro_110,fraction,0
+Hydro_128,fraction,0
+Hydro_129,fraction,0
+Hydro_139,fraction,0
+Hydro_140,fraction,0
+Hydro_143,fraction,0
+Hydro_144,fraction,0
+Hydro_161,fraction,0
+Hydro_163,fraction,0
+Hydro_164,fraction,0
+Hydro_177,fraction,0
+Hydro_192,fraction,0
+Hydro_199,fraction,0
+Hydro_209,fraction,0
+Hydro_211,fraction,0
+Hydro_214,fraction,0
+Hydro_215,fraction,0
+Hydro_230,fraction,0
+Hydro_234,fraction,0
+Hydro_245,fraction,0
+Hydro_247,fraction,0
+Hydro_251,fraction,0
+Hydro_252,fraction,0
+Hydro_260,fraction,0
+Hydro_261,fraction,0
+Hydro_263,fraction,0
+Hydro_264,fraction,0
+Hydro_274,fraction,0
+Hydro_323,fraction,0
+Hydro_336,fraction,0
+Hydro_344,fraction,0
+Hydro_356,fraction,0
+Hydro_357,fraction,0
+Hydro_363,fraction,0
+Hydro_374,fraction,0
+Hydro_381,fraction,0
+Hydro_384,fraction,0
+Hydro_386,fraction,0
+Hydro_391,fraction,0
+Hydro_397,fraction,0
+Hydro_408,fraction,0
+Hydro_413,fraction,0
+Hydro_421,fraction,0
+Hydro_424,fraction,0
+Hydro_431,fraction,0
+Hydro_440,fraction,0
+Hydro_445,fraction,0
+Hydro_446,fraction,0
+Hydro_448,fraction,0
+Hydro_460,fraction,0
+Hydro_461,fraction,0
+Hydro_469,fraction,0
+Hydro_474,fraction,0
+Hydro_481,fraction,0
+Hydro_488,fraction,0
+Hydro_490,fraction,0
+Hydro_499,fraction,0
+Hydro_522,fraction,0
+Hydro_541,fraction,0
+Hydro_551,fraction,0
+Hydro_569,fraction,0
+Hydro_578,fraction,0
+Hydro_581,fraction,0
+Hydro_583,fraction,0
+Hydro_584,fraction,0
+Hydro_595,fraction,0
+Hydro_626,fraction,0
+Hydro_627,fraction,0
+Hydro_661,fraction,0
+Hydro_675,fraction,0
+Hydro_678,fraction,0
+Hydro_718,fraction,0
+Hydro_742,fraction,0
+Hydro_769,fraction,0
+Hydro_797,fraction,0
+Hydro_803,fraction,0
+Hydro_904,fraction,0
+SmallHydro,fraction,0
+Geothermal,fraction,0.7
+Coal,fraction,0.7
+Gas,fraction,0.7
+Bioenergy,fraction,0.7
+SolarPV,fraction,0.7
+OnshoreWind,fraction,0.7
+1-hour Battery,fraction,0.7
+2-hour Battery,fraction,0.7
+4-hour Battery,fraction,0.7
+6-hour PSH,fraction,0
+18-hour PSH,fraction,0
+OffshoreWind_Fixed,fraction,0.7
+OffshoreWind_Floating,fraction,0.7
+6-hour CL VNM A,fraction,0
+18-hour CL LAO AA,fraction,0
+18-hour CL LAO A,fraction,0
+18-hour CL MMR AA,fraction,0
+18-hour CL MMR A,fraction,0
+18-hour CL THA AA,fraction,0
+18-hour CL THA A,fraction,0
+18-hour CL VNM AA,fraction,0
+18-hour CL VNM A,fraction,0
+50-hour CL LAO AAA,fraction,0
+50-hour CL LAO AA,fraction,0
+50-hour CL LAO A,fraction,0
+50-hour CL MMR AAA,fraction,0
+50-hour CL MMR AA,fraction,0
+50-hour CL MMR A,fraction,0
+50-hour CL THA AA,fraction,0
+50-hour CL THA A,fraction,0
+50-hour CL VNM AAA,fraction,0
+50-hour CL VNM AA,fraction,0
+50-hour CL VNM A,fraction,0
+200-hour CL LAO AAA,fraction,0
+200-hour CL LAO AA,fraction,0
+200-hour CL MMR AAA,fraction,0
+200-hour CL MMR AA,fraction,0
+200-hour CL VNM AAA,fraction,0
+200-hour CL VNM AA,fraction,0
+18-hour OL LAO AAA,fraction,0
+18-hour OL LAO AA,fraction,0
+18-hour OL LAO A,fraction,0
+18-hour OL MMR AAA,fraction,0
+18-hour OL MMR AA,fraction,0
+18-hour OL MMR A,fraction,0
+18-hour OL THA AAA,fraction,0
+18-hour OL THA AA,fraction,0
+18-hour OL THA A,fraction,0
+18-hour OL VNM AAA,fraction,0
+18-hour OL VNM AA,fraction,0
+18-hour OL VNM A,fraction,0
+50-hour OL LAO AAA,fraction,0
+50-hour OL LAO AA,fraction,0
+50-hour OL LAO A,fraction,0
+50-hour OL MMR AAA,fraction,0
+50-hour OL MMR AA,fraction,0
+50-hour OL MMR A,fraction,0
+50-hour OL THA AAA,fraction,0
+50-hour OL THA AA,fraction,0
+50-hour OL THA A,fraction,0
+50-hour OL VNM AAA,fraction,0
+50-hour OL VNM AA,fraction,0
+50-hour OL VNM A,fraction,0
+200-hour OL LAO AAA,fraction,0
+200-hour OL LAO AA,fraction,0
+200-hour OL LAO A,fraction,0
+200-hour OL MMR AAA,fraction,0
+200-hour OL MMR AA,fraction,0
+200-hour OL MMR A,fraction,0
+200-hour OL THA AAA,fraction,0
+200-hour OL THA AA,fraction,0
+200-hour OL THA A,fraction,0
+200-hour OL VNM AAA,fraction,0
+200-hour OL VNM AA,fraction,0
+200-hour OL VNM A,fraction,0

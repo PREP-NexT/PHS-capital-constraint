@@ -1,0 +1,9 @@
+site_type,country,candidates,china_territory,protected,elevation,road_buffer,cross_border,no_water,screened_in,GWh_in
+CL,Laos,3858,0,43,0,0,281,0,3541,472375.0
+CL,Myanmar,8706,2,32,0,0,674,0,8010,1081905.0
+CL,Thailand,611,0,96,0,0,48,0,484,46435.0
+CL,Vietnam,4842,1,175,0,0,322,0,4370,507632.0
+OL,Laos,385,0,49,0,0,0,0,336,312437.2317748091
+OL,Myanmar,889,4,96,0,0,0,0,792,1142032.083166219
+OL,Thailand,30,0,17,0,0,0,0,13,8144.078709727139
+OL,Vietnam,97,0,4,0,0,0,0,93,75939.4110713587

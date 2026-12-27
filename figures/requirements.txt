@@ -1,0 +1,15 @@
+# versions used to draw the figures (2026-12-24)
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+xarray==2025.6.1
+netCDF4==1.5.8
+matplotlib==3.10.7
+geopandas==1.1.1
+shapely==2.0.7
+networkx==3.4.2
+openpyxl==3.1.5
+Pillow==12.3.0
+highspy==1.14.0
+rasterio==1.4.4
+pytest==9.1.1

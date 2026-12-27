@@ -1,0 +1,46 @@
+[
+  {
+    "dst": "figures/Fig3_Impact/00_data/raw/model_inputs/CONSTRAINED/demand.csv",
+    "src": "inputs/input_v3_20261223/input/demand.csv"
+  },
+  {
+    "dst": "figures/Fig3_Impact/00_data/raw/model_inputs/CONSTRAINED/reservoir_inflow.csv",
+    "src": "inputs/input_v3_20261223/input/reservoir_inflow.csv"
+  },
+  {
+    "dst": "figures/Fig3_Impact/00_data/raw/model_inputs/CONSTRAINED/tech_max_gen_profile.csv",
+    "src": "inputs/input_v3_20261223/input/tech_max_gen_profile.csv"
+  },
+  {
+    "dst": "figures/FigS10_Storage_Operation/00_data/raw/model_inputs/CONSTRAINED/demand.csv",
+    "src": "inputs/input_v3_20261223/input/demand.csv"
+  },
+  {
+    "dst": "figures/FigS10_Storage_Operation/00_data/raw/model_inputs/CONSTRAINED/tech_max_gen_profile.csv",
+    "src": "inputs/input_v3_20261223/input/tech_max_gen_profile.csv"
+  },
+  {
+    "dst": "figures/FigS11_Daily_Dispatch/00_data/raw/model_inputs/CONSTRAINED/demand.csv",
+    "src": "inputs/input_v3_20261223/input/demand.csv"
+  },
+  {
+    "dst": "figures/FigS11_Daily_Dispatch/00_data/raw/model_inputs/CONSTRAINED/tech_max_gen_profile.csv",
+    "src": "inputs/input_v3_20261223/input/tech_max_gen_profile.csv"
+  },
+  {
+    "dst": "figures/FigS5_Storage_Utilization/00_data/raw/model_inputs/CONSTRAINED/demand.csv",
+    "src": "inputs/input_v3_20261223/input/demand.csv"
+  },
+  {
+    "dst": "figures/FigS5_Storage_Utilization/00_data/raw/model_inputs/CONSTRAINED/tech_max_gen_profile.csv",
+    "src": "inputs/input_v3_20261223/input/tech_max_gen_profile.csv"
+  },
+  {
+    "dst": "figures/FigS7_Country_Generation/00_data/raw/model_inputs/CONSTRAINED/demand.csv",
+    "src": "inputs/input_v3_20261223/input/demand.csv"
+  },
+  {
+    "dst": "figures/FigS7_Country_Generation/00_data/raw/model_inputs/CONSTRAINED/tech_max_gen_profile.csv",
+    "src": "inputs/input_v3_20261223/input/tech_max_gen_profile.csv"
+  }
+]

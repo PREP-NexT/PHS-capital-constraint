@@ -1,0 +1,13 @@
+scenario,metric,season,value
+CONSTRAINED,Solar PV capacity factor [%],Dry (Nov–Apr),19.533785105180854
+CONSTRAINED,Solar PV capacity factor [%],Monsoon (May–Oct),17.758048715295605
+CONSTRAINED,Wind capacity factor [%],Dry (Nov–Apr),49.70267845506178
+CONSTRAINED,Wind capacity factor [%],Monsoon (May–Oct),29.534450308968886
+CONSTRAINED,Reservoir inflow [m3/s],Dry (Nov–Apr),11625.910589379822
+CONSTRAINED,Reservoir inflow [m3/s],Monsoon (May–Oct),29173.08158710962
+UNCONSTRAINED,Solar PV capacity factor [%],Dry (Nov–Apr),19.533979576712856
+UNCONSTRAINED,Solar PV capacity factor [%],Monsoon (May–Oct),17.75580545752397
+UNCONSTRAINED,Wind capacity factor [%],Dry (Nov–Apr),50.055079954541895
+UNCONSTRAINED,Wind capacity factor [%],Monsoon (May–Oct),29.706542527913765
+UNCONSTRAINED,Reservoir inflow [m3/s],Dry (Nov–Apr),11625.910589379822
+UNCONSTRAINED,Reservoir inflow [m3/s],Monsoon (May–Oct),29173.08158710962

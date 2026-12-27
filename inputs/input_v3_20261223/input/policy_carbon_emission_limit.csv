@@ -1,0 +1,16 @@
+limit_id,year,unit,value,zones
+THA,2030,tonneCO2,79669193,Thailand
+THA,2040,tonneCO2,35181512,Thailand
+THA,2050,tonneCO2,34337578,Thailand
+VNM,2030,tonneCO2,156179604,Vietnam
+VNM,2040,tonneCO2,133529926,Vietnam
+VNM,2050,tonneCO2,136646161,Vietnam
+MMR,2030,tonneCO2,3160188,Myanmar
+MMR,2040,tonneCO2,1387218,Myanmar
+MMR,2050,tonneCO2,1261107,Myanmar
+KHM,2030,tonneCO2,3206609,Cambodia
+KHM,2040,tonneCO2,3416259,Cambodia
+KHM,2050,tonneCO2,3196298,Cambodia
+LAO,2030,tonneCO2,5870036,Laos
+LAO,2040,tonneCO2,4939492,Laos
+LAO,2050,tonneCO2,4237194,Laos

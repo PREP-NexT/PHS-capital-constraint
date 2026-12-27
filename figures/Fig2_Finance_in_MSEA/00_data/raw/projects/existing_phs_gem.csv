@@ -1,0 +1,5 @@
+name,country,status,start_year,power_MW,duration_h,energy_GWh,site_type,in_model,latitude,longitude
+Bhumibol,Thailand,operating,1996.0,171,6.0,1.026,,True,17.2414,98.9732
+Lam Ta Khong,Thailand,operating,2001.0,1000,6.0,6.0,,True,14.8653,101.5603
+Srinagarind,Thailand,operating,1980.0,360,6.0,2.16,,True,14.4075,99.1261
+Bac Ai,Vietnam,construction,2029.0,1200,7.0,8.4,OL,False,11.8873,108.7884

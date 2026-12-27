@@ -1,0 +1,856 @@
+tech,zone,unit,value
+Hydro_1,Thailand,fraction,0.07171946728
+Hydro_1,Vietnam,fraction,0.08956272644
+Hydro_1,Myanmar,fraction,0.2033135036
+Hydro_1,Cambodia,fraction,0.1210858176
+Hydro_1,Laos,fraction,0.1653965779
+Hydro_2,Thailand,fraction,0.07171946728
+Hydro_2,Vietnam,fraction,0.08956272644
+Hydro_2,Myanmar,fraction,0.2033135036
+Hydro_2,Cambodia,fraction,0.1210858176
+Hydro_2,Laos,fraction,0.1653965779
+Hydro_5,Thailand,fraction,0.07171946728
+Hydro_5,Vietnam,fraction,0.08956272644
+Hydro_5,Myanmar,fraction,0.2033135036
+Hydro_5,Cambodia,fraction,0.1210858176
+Hydro_5,Laos,fraction,0.1653965779
+Hydro_8,Thailand,fraction,0.07171946728
+Hydro_8,Vietnam,fraction,0.08956272644
+Hydro_8,Myanmar,fraction,0.2033135036
+Hydro_8,Cambodia,fraction,0.1210858176
+Hydro_8,Laos,fraction,0.1653965779
+Hydro_17,Thailand,fraction,0.07171946728
+Hydro_17,Vietnam,fraction,0.08956272644
+Hydro_17,Myanmar,fraction,0.2033135036
+Hydro_17,Cambodia,fraction,0.1210858176
+Hydro_17,Laos,fraction,0.1653965779
+Hydro_19,Thailand,fraction,0.07171946728
+Hydro_19,Vietnam,fraction,0.08956272644
+Hydro_19,Myanmar,fraction,0.2033135036
+Hydro_19,Cambodia,fraction,0.1210858176
+Hydro_19,Laos,fraction,0.1653965779
+Hydro_26,Thailand,fraction,0.07171946728
+Hydro_26,Vietnam,fraction,0.08956272644
+Hydro_26,Myanmar,fraction,0.2033135036
+Hydro_26,Cambodia,fraction,0.1210858176
+Hydro_26,Laos,fraction,0.1653965779
+Hydro_27,Thailand,fraction,0.07171946728
+Hydro_27,Vietnam,fraction,0.08956272644
+Hydro_27,Myanmar,fraction,0.2033135036
+Hydro_27,Cambodia,fraction,0.1210858176
+Hydro_27,Laos,fraction,0.1653965779
+Hydro_30,Thailand,fraction,0.07171946728
+Hydro_30,Vietnam,fraction,0.08956272644
+Hydro_30,Myanmar,fraction,0.2033135036
+Hydro_30,Cambodia,fraction,0.1210858176
+Hydro_30,Laos,fraction,0.1653965779
+Hydro_35,Thailand,fraction,0.07171946728
+Hydro_35,Vietnam,fraction,0.08956272644
+Hydro_35,Myanmar,fraction,0.2033135036
+Hydro_35,Cambodia,fraction,0.1210858176
+Hydro_35,Laos,fraction,0.1653965779
+Hydro_37,Thailand,fraction,0.07171946728
+Hydro_37,Vietnam,fraction,0.08956272644
+Hydro_37,Myanmar,fraction,0.2033135036
+Hydro_37,Cambodia,fraction,0.1210858176
+Hydro_37,Laos,fraction,0.1653965779
+Hydro_38,Thailand,fraction,0.07171946728
+Hydro_38,Vietnam,fraction,0.08956272644
+Hydro_38,Myanmar,fraction,0.2033135036
+Hydro_38,Cambodia,fraction,0.1210858176
+Hydro_38,Laos,fraction,0.1653965779
+Hydro_41,Thailand,fraction,0.07171946728
+Hydro_41,Vietnam,fraction,0.08956272644
+Hydro_41,Myanmar,fraction,0.2033135036
+Hydro_41,Cambodia,fraction,0.1210858176
+Hydro_41,Laos,fraction,0.1653965779
+Hydro_46,Thailand,fraction,0.07171946728
+Hydro_46,Vietnam,fraction,0.08956272644
+Hydro_46,Myanmar,fraction,0.2033135036
+Hydro_46,Cambodia,fraction,0.1210858176
+Hydro_46,Laos,fraction,0.1653965779
+Hydro_50,Thailand,fraction,0.07171946728
+Hydro_50,Vietnam,fraction,0.08956272644
+Hydro_50,Myanmar,fraction,0.2033135036
+Hydro_50,Cambodia,fraction,0.1210858176
+Hydro_50,Laos,fraction,0.1653965779
+Hydro_71,Thailand,fraction,0.07171946728
+Hydro_71,Vietnam,fraction,0.08956272644
+Hydro_71,Myanmar,fraction,0.2033135036
+Hydro_71,Cambodia,fraction,0.1210858176
+Hydro_71,Laos,fraction,0.1653965779
+Hydro_81,Thailand,fraction,0.07171946728
+Hydro_81,Vietnam,fraction,0.08956272644
+Hydro_81,Myanmar,fraction,0.2033135036
+Hydro_81,Cambodia,fraction,0.1210858176
+Hydro_81,Laos,fraction,0.1653965779
+Hydro_99,Thailand,fraction,0.07171946728
+Hydro_99,Vietnam,fraction,0.08956272644
+Hydro_99,Myanmar,fraction,0.2033135036
+Hydro_99,Cambodia,fraction,0.1210858176
+Hydro_99,Laos,fraction,0.1653965779
+Hydro_110,Thailand,fraction,0.07171946728
+Hydro_110,Vietnam,fraction,0.08956272644
+Hydro_110,Myanmar,fraction,0.2033135036
+Hydro_110,Cambodia,fraction,0.1210858176
+Hydro_110,Laos,fraction,0.1653965779
+Hydro_128,Thailand,fraction,0.07171946728
+Hydro_128,Vietnam,fraction,0.08956272644
+Hydro_128,Myanmar,fraction,0.2033135036
+Hydro_128,Cambodia,fraction,0.1210858176
+Hydro_128,Laos,fraction,0.1653965779
+Hydro_129,Thailand,fraction,0.07171946728
+Hydro_129,Vietnam,fraction,0.08956272644
+Hydro_129,Myanmar,fraction,0.2033135036
+Hydro_129,Cambodia,fraction,0.1210858176
+Hydro_129,Laos,fraction,0.1653965779
+Hydro_139,Thailand,fraction,0.07171946728
+Hydro_139,Vietnam,fraction,0.08956272644
+Hydro_139,Myanmar,fraction,0.2033135036
+Hydro_139,Cambodia,fraction,0.1210858176
+Hydro_139,Laos,fraction,0.1653965779
+Hydro_140,Thailand,fraction,0.07171946728
+Hydro_140,Vietnam,fraction,0.08956272644
+Hydro_140,Myanmar,fraction,0.2033135036
+Hydro_140,Cambodia,fraction,0.1210858176
+Hydro_140,Laos,fraction,0.1653965779
+Hydro_143,Thailand,fraction,0.07171946728
+Hydro_143,Vietnam,fraction,0.08956272644
+Hydro_143,Myanmar,fraction,0.2033135036
+Hydro_143,Cambodia,fraction,0.1210858176
+Hydro_143,Laos,fraction,0.1653965779
+Hydro_144,Thailand,fraction,0.07171946728
+Hydro_144,Vietnam,fraction,0.08956272644
+Hydro_144,Myanmar,fraction,0.2033135036
+Hydro_144,Cambodia,fraction,0.1210858176
+Hydro_144,Laos,fraction,0.1653965779
+Hydro_161,Thailand,fraction,0.07171946728
+Hydro_161,Vietnam,fraction,0.08956272644
+Hydro_161,Myanmar,fraction,0.2033135036
+Hydro_161,Cambodia,fraction,0.1210858176
+Hydro_161,Laos,fraction,0.1653965779
+Hydro_163,Thailand,fraction,0.07171946728
+Hydro_163,Vietnam,fraction,0.08956272644
+Hydro_163,Myanmar,fraction,0.2033135036
+Hydro_163,Cambodia,fraction,0.1210858176
+Hydro_163,Laos,fraction,0.1653965779
+Hydro_164,Thailand,fraction,0.07171946728
+Hydro_164,Vietnam,fraction,0.08956272644
+Hydro_164,Myanmar,fraction,0.2033135036
+Hydro_164,Cambodia,fraction,0.1210858176
+Hydro_164,Laos,fraction,0.1653965779
+Hydro_177,Thailand,fraction,0.07171946728
+Hydro_177,Vietnam,fraction,0.08956272644
+Hydro_177,Myanmar,fraction,0.2033135036
+Hydro_177,Cambodia,fraction,0.1210858176
+Hydro_177,Laos,fraction,0.1653965779
+Hydro_192,Thailand,fraction,0.07171946728
+Hydro_192,Vietnam,fraction,0.08956272644
+Hydro_192,Myanmar,fraction,0.2033135036
+Hydro_192,Cambodia,fraction,0.1210858176
+Hydro_192,Laos,fraction,0.1653965779
+Hydro_199,Thailand,fraction,0.07171946728
+Hydro_199,Vietnam,fraction,0.08956272644
+Hydro_199,Myanmar,fraction,0.2033135036
+Hydro_199,Cambodia,fraction,0.1210858176
+Hydro_199,Laos,fraction,0.1653965779
+Hydro_209,Thailand,fraction,0.07171946728
+Hydro_209,Vietnam,fraction,0.08956272644
+Hydro_209,Myanmar,fraction,0.2033135036
+Hydro_209,Cambodia,fraction,0.1210858176
+Hydro_209,Laos,fraction,0.1653965779
+Hydro_211,Thailand,fraction,0.07171946728
+Hydro_211,Vietnam,fraction,0.08956272644
+Hydro_211,Myanmar,fraction,0.2033135036
+Hydro_211,Cambodia,fraction,0.1210858176
+Hydro_211,Laos,fraction,0.1653965779
+Hydro_214,Thailand,fraction,0.07171946728
+Hydro_214,Vietnam,fraction,0.08956272644
+Hydro_214,Myanmar,fraction,0.2033135036
+Hydro_214,Cambodia,fraction,0.1210858176
+Hydro_214,Laos,fraction,0.1653965779
+Hydro_215,Thailand,fraction,0.07171946728
+Hydro_215,Vietnam,fraction,0.08956272644
+Hydro_215,Myanmar,fraction,0.2033135036
+Hydro_215,Cambodia,fraction,0.1210858176
+Hydro_215,Laos,fraction,0.1653965779
+Hydro_230,Thailand,fraction,0.07171946728
+Hydro_230,Vietnam,fraction,0.08956272644
+Hydro_230,Myanmar,fraction,0.2033135036
+Hydro_230,Cambodia,fraction,0.1210858176
+Hydro_230,Laos,fraction,0.1653965779
+Hydro_234,Thailand,fraction,0.07171946728
+Hydro_234,Vietnam,fraction,0.08956272644
+Hydro_234,Myanmar,fraction,0.2033135036
+Hydro_234,Cambodia,fraction,0.1210858176
+Hydro_234,Laos,fraction,0.1653965779
+Hydro_245,Thailand,fraction,0.07171946728
+Hydro_245,Vietnam,fraction,0.08956272644
+Hydro_245,Myanmar,fraction,0.2033135036
+Hydro_245,Cambodia,fraction,0.1210858176
+Hydro_245,Laos,fraction,0.1653965779
+Hydro_247,Thailand,fraction,0.07171946728
+Hydro_247,Vietnam,fraction,0.08956272644
+Hydro_247,Myanmar,fraction,0.2033135036
+Hydro_247,Cambodia,fraction,0.1210858176
+Hydro_247,Laos,fraction,0.1653965779
+Hydro_251,Thailand,fraction,0.07171946728
+Hydro_251,Vietnam,fraction,0.08956272644
+Hydro_251,Myanmar,fraction,0.2033135036
+Hydro_251,Cambodia,fraction,0.1210858176
+Hydro_251,Laos,fraction,0.1653965779
+Hydro_252,Thailand,fraction,0.07171946728
+Hydro_252,Vietnam,fraction,0.08956272644
+Hydro_252,Myanmar,fraction,0.2033135036
+Hydro_252,Cambodia,fraction,0.1210858176
+Hydro_252,Laos,fraction,0.1653965779
+Hydro_260,Thailand,fraction,0.07171946728
+Hydro_260,Vietnam,fraction,0.08956272644
+Hydro_260,Myanmar,fraction,0.2033135036
+Hydro_260,Cambodia,fraction,0.1210858176
+Hydro_260,Laos,fraction,0.1653965779
+Hydro_261,Thailand,fraction,0.07171946728
+Hydro_261,Vietnam,fraction,0.08956272644
+Hydro_261,Myanmar,fraction,0.2033135036
+Hydro_261,Cambodia,fraction,0.1210858176
+Hydro_261,Laos,fraction,0.1653965779
+Hydro_263,Thailand,fraction,0.07171946728
+Hydro_263,Vietnam,fraction,0.08956272644
+Hydro_263,Myanmar,fraction,0.2033135036
+Hydro_263,Cambodia,fraction,0.1210858176
+Hydro_263,Laos,fraction,0.1653965779
+Hydro_264,Thailand,fraction,0.07171946728
+Hydro_264,Vietnam,fraction,0.08956272644
+Hydro_264,Myanmar,fraction,0.2033135036
+Hydro_264,Cambodia,fraction,0.1210858176
+Hydro_264,Laos,fraction,0.1653965779
+Hydro_274,Thailand,fraction,0.07171946728
+Hydro_274,Vietnam,fraction,0.08956272644
+Hydro_274,Myanmar,fraction,0.2033135036
+Hydro_274,Cambodia,fraction,0.1210858176
+Hydro_274,Laos,fraction,0.1653965779
+Hydro_323,Thailand,fraction,0.07171946728
+Hydro_323,Vietnam,fraction,0.08956272644
+Hydro_323,Myanmar,fraction,0.2033135036
+Hydro_323,Cambodia,fraction,0.1210858176
+Hydro_323,Laos,fraction,0.1653965779
+Hydro_336,Thailand,fraction,0.07171946728
+Hydro_336,Vietnam,fraction,0.08956272644
+Hydro_336,Myanmar,fraction,0.2033135036
+Hydro_336,Cambodia,fraction,0.1210858176
+Hydro_336,Laos,fraction,0.1653965779
+Hydro_344,Thailand,fraction,0.07171946728
+Hydro_344,Vietnam,fraction,0.08956272644
+Hydro_344,Myanmar,fraction,0.2033135036
+Hydro_344,Cambodia,fraction,0.1210858176
+Hydro_344,Laos,fraction,0.1653965779
+Hydro_356,Thailand,fraction,0.07171946728
+Hydro_356,Vietnam,fraction,0.08956272644
+Hydro_356,Myanmar,fraction,0.2033135036
+Hydro_356,Cambodia,fraction,0.1210858176
+Hydro_356,Laos,fraction,0.1653965779
+Hydro_357,Thailand,fraction,0.07171946728
+Hydro_357,Vietnam,fraction,0.08956272644
+Hydro_357,Myanmar,fraction,0.2033135036
+Hydro_357,Cambodia,fraction,0.1210858176
+Hydro_357,Laos,fraction,0.1653965779
+Hydro_363,Thailand,fraction,0.07171946728
+Hydro_363,Vietnam,fraction,0.08956272644
+Hydro_363,Myanmar,fraction,0.2033135036
+Hydro_363,Cambodia,fraction,0.1210858176
+Hydro_363,Laos,fraction,0.1653965779
+Hydro_374,Thailand,fraction,0.07171946728
+Hydro_374,Vietnam,fraction,0.08956272644
+Hydro_374,Myanmar,fraction,0.2033135036
+Hydro_374,Cambodia,fraction,0.1210858176
+Hydro_374,Laos,fraction,0.1653965779
+Hydro_381,Thailand,fraction,0.07171946728
+Hydro_381,Vietnam,fraction,0.08956272644
+Hydro_381,Myanmar,fraction,0.2033135036
+Hydro_381,Cambodia,fraction,0.1210858176
+Hydro_381,Laos,fraction,0.1653965779
+Hydro_384,Thailand,fraction,0.07171946728
+Hydro_384,Vietnam,fraction,0.08956272644
+Hydro_384,Myanmar,fraction,0.2033135036
+Hydro_384,Cambodia,fraction,0.1210858176
+Hydro_384,Laos,fraction,0.1653965779
+Hydro_386,Thailand,fraction,0.07171946728
+Hydro_386,Vietnam,fraction,0.08956272644
+Hydro_386,Myanmar,fraction,0.2033135036
+Hydro_386,Cambodia,fraction,0.1210858176
+Hydro_386,Laos,fraction,0.1653965779
+Hydro_391,Thailand,fraction,0.07171946728
+Hydro_391,Vietnam,fraction,0.08956272644
+Hydro_391,Myanmar,fraction,0.2033135036
+Hydro_391,Cambodia,fraction,0.1210858176
+Hydro_391,Laos,fraction,0.1653965779
+Hydro_397,Thailand,fraction,0.07171946728
+Hydro_397,Vietnam,fraction,0.08956272644
+Hydro_397,Myanmar,fraction,0.2033135036
+Hydro_397,Cambodia,fraction,0.1210858176
+Hydro_397,Laos,fraction,0.1653965779
+Hydro_408,Thailand,fraction,0.07171946728
+Hydro_408,Vietnam,fraction,0.08956272644
+Hydro_408,Myanmar,fraction,0.2033135036
+Hydro_408,Cambodia,fraction,0.1210858176
+Hydro_408,Laos,fraction,0.1653965779
+Hydro_413,Thailand,fraction,0.07171946728
+Hydro_413,Vietnam,fraction,0.08956272644
+Hydro_413,Myanmar,fraction,0.2033135036
+Hydro_413,Cambodia,fraction,0.1210858176
+Hydro_413,Laos,fraction,0.1653965779
+Hydro_421,Thailand,fraction,0.07171946728
+Hydro_421,Vietnam,fraction,0.08956272644
+Hydro_421,Myanmar,fraction,0.2033135036
+Hydro_421,Cambodia,fraction,0.1210858176
+Hydro_421,Laos,fraction,0.1653965779
+Hydro_424,Thailand,fraction,0.07171946728
+Hydro_424,Vietnam,fraction,0.08956272644
+Hydro_424,Myanmar,fraction,0.2033135036
+Hydro_424,Cambodia,fraction,0.1210858176
+Hydro_424,Laos,fraction,0.1653965779
+Hydro_431,Thailand,fraction,0.07171946728
+Hydro_431,Vietnam,fraction,0.08956272644
+Hydro_431,Myanmar,fraction,0.2033135036
+Hydro_431,Cambodia,fraction,0.1210858176
+Hydro_431,Laos,fraction,0.1653965779
+Hydro_440,Thailand,fraction,0.07171946728
+Hydro_440,Vietnam,fraction,0.08956272644
+Hydro_440,Myanmar,fraction,0.2033135036
+Hydro_440,Cambodia,fraction,0.1210858176
+Hydro_440,Laos,fraction,0.1653965779
+Hydro_445,Thailand,fraction,0.07171946728
+Hydro_445,Vietnam,fraction,0.08956272644
+Hydro_445,Myanmar,fraction,0.2033135036
+Hydro_445,Cambodia,fraction,0.1210858176
+Hydro_445,Laos,fraction,0.1653965779
+Hydro_446,Thailand,fraction,0.07171946728
+Hydro_446,Vietnam,fraction,0.08956272644
+Hydro_446,Myanmar,fraction,0.2033135036
+Hydro_446,Cambodia,fraction,0.1210858176
+Hydro_446,Laos,fraction,0.1653965779
+Hydro_448,Thailand,fraction,0.07171946728
+Hydro_448,Vietnam,fraction,0.08956272644
+Hydro_448,Myanmar,fraction,0.2033135036
+Hydro_448,Cambodia,fraction,0.1210858176
+Hydro_448,Laos,fraction,0.1653965779
+Hydro_460,Thailand,fraction,0.07171946728
+Hydro_460,Vietnam,fraction,0.08956272644
+Hydro_460,Myanmar,fraction,0.2033135036
+Hydro_460,Cambodia,fraction,0.1210858176
+Hydro_460,Laos,fraction,0.1653965779
+Hydro_461,Thailand,fraction,0.07171946728
+Hydro_461,Vietnam,fraction,0.08956272644
+Hydro_461,Myanmar,fraction,0.2033135036
+Hydro_461,Cambodia,fraction,0.1210858176
+Hydro_461,Laos,fraction,0.1653965779
+Hydro_469,Thailand,fraction,0.07171946728
+Hydro_469,Vietnam,fraction,0.08956272644
+Hydro_469,Myanmar,fraction,0.2033135036
+Hydro_469,Cambodia,fraction,0.1210858176
+Hydro_469,Laos,fraction,0.1653965779
+Hydro_474,Thailand,fraction,0.07171946728
+Hydro_474,Vietnam,fraction,0.08956272644
+Hydro_474,Myanmar,fraction,0.2033135036
+Hydro_474,Cambodia,fraction,0.1210858176
+Hydro_474,Laos,fraction,0.1653965779
+Hydro_481,Thailand,fraction,0.07171946728
+Hydro_481,Vietnam,fraction,0.08956272644
+Hydro_481,Myanmar,fraction,0.2033135036
+Hydro_481,Cambodia,fraction,0.1210858176
+Hydro_481,Laos,fraction,0.1653965779
+Hydro_488,Thailand,fraction,0.07171946728
+Hydro_488,Vietnam,fraction,0.08956272644
+Hydro_488,Myanmar,fraction,0.2033135036
+Hydro_488,Cambodia,fraction,0.1210858176
+Hydro_488,Laos,fraction,0.1653965779
+Hydro_490,Thailand,fraction,0.07171946728
+Hydro_490,Vietnam,fraction,0.08956272644
+Hydro_490,Myanmar,fraction,0.2033135036
+Hydro_490,Cambodia,fraction,0.1210858176
+Hydro_490,Laos,fraction,0.1653965779
+Hydro_499,Thailand,fraction,0.07171946728
+Hydro_499,Vietnam,fraction,0.08956272644
+Hydro_499,Myanmar,fraction,0.2033135036
+Hydro_499,Cambodia,fraction,0.1210858176
+Hydro_499,Laos,fraction,0.1653965779
+Hydro_522,Thailand,fraction,0.07171946728
+Hydro_522,Vietnam,fraction,0.08956272644
+Hydro_522,Myanmar,fraction,0.2033135036
+Hydro_522,Cambodia,fraction,0.1210858176
+Hydro_522,Laos,fraction,0.1653965779
+Hydro_541,Thailand,fraction,0.07171946728
+Hydro_541,Vietnam,fraction,0.08956272644
+Hydro_541,Myanmar,fraction,0.2033135036
+Hydro_541,Cambodia,fraction,0.1210858176
+Hydro_541,Laos,fraction,0.1653965779
+Hydro_551,Thailand,fraction,0.07171946728
+Hydro_551,Vietnam,fraction,0.08956272644
+Hydro_551,Myanmar,fraction,0.2033135036
+Hydro_551,Cambodia,fraction,0.1210858176
+Hydro_551,Laos,fraction,0.1653965779
+Hydro_569,Thailand,fraction,0.07171946728
+Hydro_569,Vietnam,fraction,0.08956272644
+Hydro_569,Myanmar,fraction,0.2033135036
+Hydro_569,Cambodia,fraction,0.1210858176
+Hydro_569,Laos,fraction,0.1653965779
+Hydro_578,Thailand,fraction,0.07171946728
+Hydro_578,Vietnam,fraction,0.08956272644
+Hydro_578,Myanmar,fraction,0.2033135036
+Hydro_578,Cambodia,fraction,0.1210858176
+Hydro_578,Laos,fraction,0.1653965779
+Hydro_581,Thailand,fraction,0.07171946728
+Hydro_581,Vietnam,fraction,0.08956272644
+Hydro_581,Myanmar,fraction,0.2033135036
+Hydro_581,Cambodia,fraction,0.1210858176
+Hydro_581,Laos,fraction,0.1653965779
+Hydro_583,Thailand,fraction,0.07171946728
+Hydro_583,Vietnam,fraction,0.08956272644
+Hydro_583,Myanmar,fraction,0.2033135036
+Hydro_583,Cambodia,fraction,0.1210858176
+Hydro_583,Laos,fraction,0.1653965779
+Hydro_584,Thailand,fraction,0.07171946728
+Hydro_584,Vietnam,fraction,0.08956272644
+Hydro_584,Myanmar,fraction,0.2033135036
+Hydro_584,Cambodia,fraction,0.1210858176
+Hydro_584,Laos,fraction,0.1653965779
+Hydro_595,Thailand,fraction,0.07171946728
+Hydro_595,Vietnam,fraction,0.08956272644
+Hydro_595,Myanmar,fraction,0.2033135036
+Hydro_595,Cambodia,fraction,0.1210858176
+Hydro_595,Laos,fraction,0.1653965779
+Hydro_626,Thailand,fraction,0.07171946728
+Hydro_626,Vietnam,fraction,0.08956272644
+Hydro_626,Myanmar,fraction,0.2033135036
+Hydro_626,Cambodia,fraction,0.1210858176
+Hydro_626,Laos,fraction,0.1653965779
+Hydro_627,Thailand,fraction,0.07171946728
+Hydro_627,Vietnam,fraction,0.08956272644
+Hydro_627,Myanmar,fraction,0.2033135036
+Hydro_627,Cambodia,fraction,0.1210858176
+Hydro_627,Laos,fraction,0.1653965779
+Hydro_661,Thailand,fraction,0.07171946728
+Hydro_661,Vietnam,fraction,0.08956272644
+Hydro_661,Myanmar,fraction,0.2033135036
+Hydro_661,Cambodia,fraction,0.1210858176
+Hydro_661,Laos,fraction,0.1653965779
+Hydro_675,Thailand,fraction,0.07171946728
+Hydro_675,Vietnam,fraction,0.08956272644
+Hydro_675,Myanmar,fraction,0.2033135036
+Hydro_675,Cambodia,fraction,0.1210858176
+Hydro_675,Laos,fraction,0.1653965779
+Hydro_678,Thailand,fraction,0.07171946728
+Hydro_678,Vietnam,fraction,0.08956272644
+Hydro_678,Myanmar,fraction,0.2033135036
+Hydro_678,Cambodia,fraction,0.1210858176
+Hydro_678,Laos,fraction,0.1653965779
+Hydro_718,Thailand,fraction,0.07171946728
+Hydro_718,Vietnam,fraction,0.08956272644
+Hydro_718,Myanmar,fraction,0.2033135036
+Hydro_718,Cambodia,fraction,0.1210858176
+Hydro_718,Laos,fraction,0.1653965779
+Hydro_742,Thailand,fraction,0.07171946728
+Hydro_742,Vietnam,fraction,0.08956272644
+Hydro_742,Myanmar,fraction,0.2033135036
+Hydro_742,Cambodia,fraction,0.1210858176
+Hydro_742,Laos,fraction,0.1653965779
+Hydro_769,Thailand,fraction,0.07171946728
+Hydro_769,Vietnam,fraction,0.08956272644
+Hydro_769,Myanmar,fraction,0.2033135036
+Hydro_769,Cambodia,fraction,0.1210858176
+Hydro_769,Laos,fraction,0.1653965779
+Hydro_797,Thailand,fraction,0.07171946728
+Hydro_797,Vietnam,fraction,0.08956272644
+Hydro_797,Myanmar,fraction,0.2033135036
+Hydro_797,Cambodia,fraction,0.1210858176
+Hydro_797,Laos,fraction,0.1653965779
+Hydro_803,Thailand,fraction,0.07171946728
+Hydro_803,Vietnam,fraction,0.08956272644
+Hydro_803,Myanmar,fraction,0.2033135036
+Hydro_803,Cambodia,fraction,0.1210858176
+Hydro_803,Laos,fraction,0.1653965779
+Hydro_904,Thailand,fraction,0.07171946728
+Hydro_904,Vietnam,fraction,0.08956272644
+Hydro_904,Myanmar,fraction,0.2033135036
+Hydro_904,Cambodia,fraction,0.1210858176
+Hydro_904,Laos,fraction,0.1653965779
+SmallHydro,Thailand,fraction,0.07171946728
+SmallHydro,Vietnam,fraction,0.08956272644
+SmallHydro,Myanmar,fraction,0.2033135036
+SmallHydro,Cambodia,fraction,0.1210858176
+SmallHydro,Laos,fraction,0.1653965779
+Geothermal,Thailand,fraction,0.07171946728
+Geothermal,Vietnam,fraction,0.08956272644
+Geothermal,Myanmar,fraction,0.2033135036
+Geothermal,Cambodia,fraction,0.1210858176
+Geothermal,Laos,fraction,0.1653965779
+Coal,Thailand,fraction,0.07171946728
+Coal,Vietnam,fraction,0.08956272644
+Coal,Myanmar,fraction,0.2033135036
+Coal,Cambodia,fraction,0.1210858176
+Coal,Laos,fraction,0.1653965779
+Gas,Thailand,fraction,0.07171946728
+Gas,Vietnam,fraction,0.08956272644
+Gas,Myanmar,fraction,0.2033135036
+Gas,Cambodia,fraction,0.1210858176
+Gas,Laos,fraction,0.1653965779
+Bioenergy,Thailand,fraction,0.07171946728
+Bioenergy,Vietnam,fraction,0.08956272644
+Bioenergy,Myanmar,fraction,0.2033135036
+Bioenergy,Cambodia,fraction,0.1210858176
+Bioenergy,Laos,fraction,0.1653965779
+SolarPV,Thailand,fraction,0.07171946728
+SolarPV,Vietnam,fraction,0.08956272644
+SolarPV,Myanmar,fraction,0.2033135036
+SolarPV,Cambodia,fraction,0.1210858176
+SolarPV,Laos,fraction,0.1653965779
+OnshoreWind,Thailand,fraction,0.07171946728
+OnshoreWind,Vietnam,fraction,0.08956272644
+OnshoreWind,Myanmar,fraction,0.2033135036
+OnshoreWind,Cambodia,fraction,0.1210858176
+OnshoreWind,Laos,fraction,0.1653965779
+1-hour Battery,Thailand,fraction,0.07171946728
+1-hour Battery,Vietnam,fraction,0.08956272644
+1-hour Battery,Myanmar,fraction,0.2033135036
+1-hour Battery,Cambodia,fraction,0.1210858176
+1-hour Battery,Laos,fraction,0.1653965779
+2-hour Battery,Thailand,fraction,0.07171946728
+2-hour Battery,Vietnam,fraction,0.08956272644
+2-hour Battery,Myanmar,fraction,0.2033135036
+2-hour Battery,Cambodia,fraction,0.1210858176
+2-hour Battery,Laos,fraction,0.1653965779
+4-hour Battery,Thailand,fraction,0.07171946728
+4-hour Battery,Vietnam,fraction,0.08956272644
+4-hour Battery,Myanmar,fraction,0.2033135036
+4-hour Battery,Cambodia,fraction,0.1210858176
+4-hour Battery,Laos,fraction,0.1653965779
+6-hour PSH,Thailand,fraction,0.07171946728
+6-hour PSH,Vietnam,fraction,0.07171946728
+6-hour PSH,Myanmar,fraction,0.07171946728
+6-hour PSH,Cambodia,fraction,0.07171946728
+6-hour PSH,Laos,fraction,0.07171946728
+18-hour PSH,Thailand,fraction,0.07171946728
+18-hour PSH,Vietnam,fraction,0.07171946728
+18-hour PSH,Myanmar,fraction,0.07171946728
+18-hour PSH,Cambodia,fraction,0.07171946728
+18-hour PSH,Laos,fraction,0.07171946728
+OffshoreWind_Fixed,Thailand,fraction,0.07171946728
+OffshoreWind_Fixed,Vietnam,fraction,0.08956272644
+OffshoreWind_Fixed,Myanmar,fraction,0.2033135036
+OffshoreWind_Fixed,Cambodia,fraction,0.1210858176
+OffshoreWind_Fixed,Laos,fraction,0.1653965779
+OffshoreWind_Floating,Thailand,fraction,0.07171946728
+OffshoreWind_Floating,Vietnam,fraction,0.08956272644
+OffshoreWind_Floating,Myanmar,fraction,0.2033135036
+OffshoreWind_Floating,Cambodia,fraction,0.1210858176
+OffshoreWind_Floating,Laos,fraction,0.1653965779
+6-hour CL VNM A,Thailand,fraction,0.07171946728
+6-hour CL VNM A,Vietnam,fraction,0.07171946728
+6-hour CL VNM A,Myanmar,fraction,0.07171946728
+6-hour CL VNM A,Cambodia,fraction,0.07171946728
+6-hour CL VNM A,Laos,fraction,0.07171946728
+18-hour CL LAO AA,Thailand,fraction,0.07171946728
+18-hour CL LAO AA,Vietnam,fraction,0.07171946728
+18-hour CL LAO AA,Myanmar,fraction,0.07171946728
+18-hour CL LAO AA,Cambodia,fraction,0.07171946728
+18-hour CL LAO AA,Laos,fraction,0.07171946728
+18-hour CL LAO A,Thailand,fraction,0.07171946728
+18-hour CL LAO A,Vietnam,fraction,0.07171946728
+18-hour CL LAO A,Myanmar,fraction,0.07171946728
+18-hour CL LAO A,Cambodia,fraction,0.07171946728
+18-hour CL LAO A,Laos,fraction,0.07171946728
+18-hour CL MMR AA,Thailand,fraction,0.07171946728
+18-hour CL MMR AA,Vietnam,fraction,0.07171946728
+18-hour CL MMR AA,Myanmar,fraction,0.07171946728
+18-hour CL MMR AA,Cambodia,fraction,0.07171946728
+18-hour CL MMR AA,Laos,fraction,0.07171946728
+18-hour CL MMR A,Thailand,fraction,0.07171946728
+18-hour CL MMR A,Vietnam,fraction,0.07171946728
+18-hour CL MMR A,Myanmar,fraction,0.07171946728
+18-hour CL MMR A,Cambodia,fraction,0.07171946728
+18-hour CL MMR A,Laos,fraction,0.07171946728
+18-hour CL THA AA,Thailand,fraction,0.07171946728
+18-hour CL THA AA,Vietnam,fraction,0.07171946728
+18-hour CL THA AA,Myanmar,fraction,0.07171946728
+18-hour CL THA AA,Cambodia,fraction,0.07171946728
+18-hour CL THA AA,Laos,fraction,0.07171946728
+18-hour CL THA A,Thailand,fraction,0.07171946728
+18-hour CL THA A,Vietnam,fraction,0.07171946728
+18-hour CL THA A,Myanmar,fraction,0.07171946728
+18-hour CL THA A,Cambodia,fraction,0.07171946728
+18-hour CL THA A,Laos,fraction,0.07171946728
+18-hour CL VNM AA,Thailand,fraction,0.07171946728
+18-hour CL VNM AA,Vietnam,fraction,0.07171946728
+18-hour CL VNM AA,Myanmar,fraction,0.07171946728
+18-hour CL VNM AA,Cambodia,fraction,0.07171946728
+18-hour CL VNM AA,Laos,fraction,0.07171946728
+18-hour CL VNM A,Thailand,fraction,0.07171946728
+18-hour CL VNM A,Vietnam,fraction,0.07171946728
+18-hour CL VNM A,Myanmar,fraction,0.07171946728
+18-hour CL VNM A,Cambodia,fraction,0.07171946728
+18-hour CL VNM A,Laos,fraction,0.07171946728
+50-hour CL LAO AAA,Thailand,fraction,0.07171946728
+50-hour CL LAO AAA,Vietnam,fraction,0.07171946728
+50-hour CL LAO AAA,Myanmar,fraction,0.07171946728
+50-hour CL LAO AAA,Cambodia,fraction,0.07171946728
+50-hour CL LAO AAA,Laos,fraction,0.07171946728
+50-hour CL LAO AA,Thailand,fraction,0.07171946728
+50-hour CL LAO AA,Vietnam,fraction,0.07171946728
+50-hour CL LAO AA,Myanmar,fraction,0.07171946728
+50-hour CL LAO AA,Cambodia,fraction,0.07171946728
+50-hour CL LAO AA,Laos,fraction,0.07171946728
+50-hour CL LAO A,Thailand,fraction,0.07171946728
+50-hour CL LAO A,Vietnam,fraction,0.07171946728
+50-hour CL LAO A,Myanmar,fraction,0.07171946728
+50-hour CL LAO A,Cambodia,fraction,0.07171946728
+50-hour CL LAO A,Laos,fraction,0.07171946728
+50-hour CL MMR AAA,Thailand,fraction,0.07171946728
+50-hour CL MMR AAA,Vietnam,fraction,0.07171946728
+50-hour CL MMR AAA,Myanmar,fraction,0.07171946728
+50-hour CL MMR AAA,Cambodia,fraction,0.07171946728
+50-hour CL MMR AAA,Laos,fraction,0.07171946728
+50-hour CL MMR AA,Thailand,fraction,0.07171946728
+50-hour CL MMR AA,Vietnam,fraction,0.07171946728
+50-hour CL MMR AA,Myanmar,fraction,0.07171946728
+50-hour CL MMR AA,Cambodia,fraction,0.07171946728
+50-hour CL MMR AA,Laos,fraction,0.07171946728
+50-hour CL MMR A,Thailand,fraction,0.07171946728
+50-hour CL MMR A,Vietnam,fraction,0.07171946728
+50-hour CL MMR A,Myanmar,fraction,0.07171946728
+50-hour CL MMR A,Cambodia,fraction,0.07171946728
+50-hour CL MMR A,Laos,fraction,0.07171946728
+50-hour CL THA AA,Thailand,fraction,0.07171946728
+50-hour CL THA AA,Vietnam,fraction,0.07171946728
+50-hour CL THA AA,Myanmar,fraction,0.07171946728
+50-hour CL THA AA,Cambodia,fraction,0.07171946728
+50-hour CL THA AA,Laos,fraction,0.07171946728
+50-hour CL THA A,Thailand,fraction,0.07171946728
+50-hour CL THA A,Vietnam,fraction,0.07171946728
+50-hour CL THA A,Myanmar,fraction,0.07171946728
+50-hour CL THA A,Cambodia,fraction,0.07171946728
+50-hour CL THA A,Laos,fraction,0.07171946728
+50-hour CL VNM AAA,Thailand,fraction,0.07171946728
+50-hour CL VNM AAA,Vietnam,fraction,0.07171946728
+50-hour CL VNM AAA,Myanmar,fraction,0.07171946728
+50-hour CL VNM AAA,Cambodia,fraction,0.07171946728
+50-hour CL VNM AAA,Laos,fraction,0.07171946728
+50-hour CL VNM AA,Thailand,fraction,0.07171946728
+50-hour CL VNM AA,Vietnam,fraction,0.07171946728
+50-hour CL VNM AA,Myanmar,fraction,0.07171946728
+50-hour CL VNM AA,Cambodia,fraction,0.07171946728
+50-hour CL VNM AA,Laos,fraction,0.07171946728
+50-hour CL VNM A,Thailand,fraction,0.07171946728
+50-hour CL VNM A,Vietnam,fraction,0.07171946728
+50-hour CL VNM A,Myanmar,fraction,0.07171946728
+50-hour CL VNM A,Cambodia,fraction,0.07171946728
+50-hour CL VNM A,Laos,fraction,0.07171946728
+200-hour CL LAO AAA,Thailand,fraction,0.07171946728
+200-hour CL LAO AAA,Vietnam,fraction,0.07171946728
+200-hour CL LAO AAA,Myanmar,fraction,0.07171946728
+200-hour CL LAO AAA,Cambodia,fraction,0.07171946728
+200-hour CL LAO AAA,Laos,fraction,0.07171946728
+200-hour CL LAO AA,Thailand,fraction,0.07171946728
+200-hour CL LAO AA,Vietnam,fraction,0.07171946728
+200-hour CL LAO AA,Myanmar,fraction,0.07171946728
+200-hour CL LAO AA,Cambodia,fraction,0.07171946728
+200-hour CL LAO AA,Laos,fraction,0.07171946728
+200-hour CL MMR AAA,Thailand,fraction,0.07171946728
+200-hour CL MMR AAA,Vietnam,fraction,0.07171946728
+200-hour CL MMR AAA,Myanmar,fraction,0.07171946728
+200-hour CL MMR AAA,Cambodia,fraction,0.07171946728
+200-hour CL MMR AAA,Laos,fraction,0.07171946728
+200-hour CL MMR AA,Thailand,fraction,0.07171946728
+200-hour CL MMR AA,Vietnam,fraction,0.07171946728
+200-hour CL MMR AA,Myanmar,fraction,0.07171946728
+200-hour CL MMR AA,Cambodia,fraction,0.07171946728
+200-hour CL MMR AA,Laos,fraction,0.07171946728
+200-hour CL VNM AAA,Thailand,fraction,0.07171946728
+200-hour CL VNM AAA,Vietnam,fraction,0.07171946728
+200-hour CL VNM AAA,Myanmar,fraction,0.07171946728
+200-hour CL VNM AAA,Cambodia,fraction,0.07171946728
+200-hour CL VNM AAA,Laos,fraction,0.07171946728
+200-hour CL VNM AA,Thailand,fraction,0.07171946728
+200-hour CL VNM AA,Vietnam,fraction,0.07171946728
+200-hour CL VNM AA,Myanmar,fraction,0.07171946728
+200-hour CL VNM AA,Cambodia,fraction,0.07171946728
+200-hour CL VNM AA,Laos,fraction,0.07171946728
+18-hour OL LAO AAA,Thailand,fraction,0.07171946728
+18-hour OL LAO AAA,Vietnam,fraction,0.07171946728
+18-hour OL LAO AAA,Myanmar,fraction,0.07171946728
+18-hour OL LAO AAA,Cambodia,fraction,0.07171946728
+18-hour OL LAO AAA,Laos,fraction,0.07171946728
+18-hour OL LAO AA,Thailand,fraction,0.07171946728
+18-hour OL LAO AA,Vietnam,fraction,0.07171946728
+18-hour OL LAO AA,Myanmar,fraction,0.07171946728
+18-hour OL LAO AA,Cambodia,fraction,0.07171946728
+18-hour OL LAO AA,Laos,fraction,0.07171946728
+18-hour OL LAO A,Thailand,fraction,0.07171946728
+18-hour OL LAO A,Vietnam,fraction,0.07171946728
+18-hour OL LAO A,Myanmar,fraction,0.07171946728
+18-hour OL LAO A,Cambodia,fraction,0.07171946728
+18-hour OL LAO A,Laos,fraction,0.07171946728
+18-hour OL MMR AAA,Thailand,fraction,0.07171946728
+18-hour OL MMR AAA,Vietnam,fraction,0.07171946728
+18-hour OL MMR AAA,Myanmar,fraction,0.07171946728
+18-hour OL MMR AAA,Cambodia,fraction,0.07171946728
+18-hour OL MMR AAA,Laos,fraction,0.07171946728
+18-hour OL MMR AA,Thailand,fraction,0.07171946728
+18-hour OL MMR AA,Vietnam,fraction,0.07171946728
+18-hour OL MMR AA,Myanmar,fraction,0.07171946728
+18-hour OL MMR AA,Cambodia,fraction,0.07171946728
+18-hour OL MMR AA,Laos,fraction,0.07171946728
+18-hour OL MMR A,Thailand,fraction,0.07171946728
+18-hour OL MMR A,Vietnam,fraction,0.07171946728
+18-hour OL MMR A,Myanmar,fraction,0.07171946728
+18-hour OL MMR A,Cambodia,fraction,0.07171946728
+18-hour OL MMR A,Laos,fraction,0.07171946728
+18-hour OL THA AAA,Thailand,fraction,0.07171946728
+18-hour OL THA AAA,Vietnam,fraction,0.07171946728
+18-hour OL THA AAA,Myanmar,fraction,0.07171946728
+18-hour OL THA AAA,Cambodia,fraction,0.07171946728
+18-hour OL THA AAA,Laos,fraction,0.07171946728
+18-hour OL THA AA,Thailand,fraction,0.07171946728
+18-hour OL THA AA,Vietnam,fraction,0.07171946728
+18-hour OL THA AA,Myanmar,fraction,0.07171946728
+18-hour OL THA AA,Cambodia,fraction,0.07171946728
+18-hour OL THA AA,Laos,fraction,0.07171946728
+18-hour OL THA A,Thailand,fraction,0.07171946728
+18-hour OL THA A,Vietnam,fraction,0.07171946728
+18-hour OL THA A,Myanmar,fraction,0.07171946728
+18-hour OL THA A,Cambodia,fraction,0.07171946728
+18-hour OL THA A,Laos,fraction,0.07171946728
+18-hour OL VNM AAA,Thailand,fraction,0.07171946728
+18-hour OL VNM AAA,Vietnam,fraction,0.07171946728
+18-hour OL VNM AAA,Myanmar,fraction,0.07171946728
+18-hour OL VNM AAA,Cambodia,fraction,0.07171946728
+18-hour OL VNM AAA,Laos,fraction,0.07171946728
+18-hour OL VNM AA,Thailand,fraction,0.07171946728
+18-hour OL VNM AA,Vietnam,fraction,0.07171946728
+18-hour OL VNM AA,Myanmar,fraction,0.07171946728
+18-hour OL VNM AA,Cambodia,fraction,0.07171946728
+18-hour OL VNM AA,Laos,fraction,0.07171946728
+18-hour OL VNM A,Thailand,fraction,0.07171946728
+18-hour OL VNM A,Vietnam,fraction,0.07171946728
+18-hour OL VNM A,Myanmar,fraction,0.07171946728
+18-hour OL VNM A,Cambodia,fraction,0.07171946728
+18-hour OL VNM A,Laos,fraction,0.07171946728
+50-hour OL LAO AAA,Thailand,fraction,0.07171946728
+50-hour OL LAO AAA,Vietnam,fraction,0.07171946728
+50-hour OL LAO AAA,Myanmar,fraction,0.07171946728
+50-hour OL LAO AAA,Cambodia,fraction,0.07171946728
+50-hour OL LAO AAA,Laos,fraction,0.07171946728
+50-hour OL LAO AA,Thailand,fraction,0.07171946728
+50-hour OL LAO AA,Vietnam,fraction,0.07171946728
+50-hour OL LAO AA,Myanmar,fraction,0.07171946728
+50-hour OL LAO AA,Cambodia,fraction,0.07171946728
+50-hour OL LAO AA,Laos,fraction,0.07171946728
+50-hour OL LAO A,Thailand,fraction,0.07171946728
+50-hour OL LAO A,Vietnam,fraction,0.07171946728
+50-hour OL LAO A,Myanmar,fraction,0.07171946728
+50-hour OL LAO A,Cambodia,fraction,0.07171946728
+50-hour OL LAO A,Laos,fraction,0.07171946728
+50-hour OL MMR AAA,Thailand,fraction,0.07171946728
+50-hour OL MMR AAA,Vietnam,fraction,0.07171946728
+50-hour OL MMR AAA,Myanmar,fraction,0.07171946728
+50-hour OL MMR AAA,Cambodia,fraction,0.07171946728
+50-hour OL MMR AAA,Laos,fraction,0.07171946728
+50-hour OL MMR AA,Thailand,fraction,0.07171946728
+50-hour OL MMR AA,Vietnam,fraction,0.07171946728
+50-hour OL MMR AA,Myanmar,fraction,0.07171946728
+50-hour OL MMR AA,Cambodia,fraction,0.07171946728
+50-hour OL MMR AA,Laos,fraction,0.07171946728
+50-hour OL MMR A,Thailand,fraction,0.07171946728
+50-hour OL MMR A,Vietnam,fraction,0.07171946728
+50-hour OL MMR A,Myanmar,fraction,0.07171946728
+50-hour OL MMR A,Cambodia,fraction,0.07171946728
+50-hour OL MMR A,Laos,fraction,0.07171946728
+50-hour OL THA AAA,Thailand,fraction,0.07171946728
+50-hour OL THA AAA,Vietnam,fraction,0.07171946728
+50-hour OL THA AAA,Myanmar,fraction,0.07171946728
+50-hour OL THA AAA,Cambodia,fraction,0.07171946728
+50-hour OL THA AAA,Laos,fraction,0.07171946728
+50-hour OL THA AA,Thailand,fraction,0.07171946728
+50-hour OL THA AA,Vietnam,fraction,0.07171946728
+50-hour OL THA AA,Myanmar,fraction,0.07171946728
+50-hour OL THA AA,Cambodia,fraction,0.07171946728
+50-hour OL THA AA,Laos,fraction,0.07171946728
+50-hour OL THA A,Thailand,fraction,0.07171946728
+50-hour OL THA A,Vietnam,fraction,0.07171946728
+50-hour OL THA A,Myanmar,fraction,0.07171946728
+50-hour OL THA A,Cambodia,fraction,0.07171946728
+50-hour OL THA A,Laos,fraction,0.07171946728
+50-hour OL VNM AAA,Thailand,fraction,0.07171946728
+50-hour OL VNM AAA,Vietnam,fraction,0.07171946728
+50-hour OL VNM AAA,Myanmar,fraction,0.07171946728
+50-hour OL VNM AAA,Cambodia,fraction,0.07171946728
+50-hour OL VNM AAA,Laos,fraction,0.07171946728
+50-hour OL VNM AA,Thailand,fraction,0.07171946728
+50-hour OL VNM AA,Vietnam,fraction,0.07171946728
+50-hour OL VNM AA,Myanmar,fraction,0.07171946728
+50-hour OL VNM AA,Cambodia,fraction,0.07171946728
+50-hour OL VNM AA,Laos,fraction,0.07171946728
+50-hour OL VNM A,Thailand,fraction,0.07171946728
+50-hour OL VNM A,Vietnam,fraction,0.07171946728
+50-hour OL VNM A,Myanmar,fraction,0.07171946728
+50-hour OL VNM A,Cambodia,fraction,0.07171946728
+50-hour OL VNM A,Laos,fraction,0.07171946728
+200-hour OL LAO AAA,Thailand,fraction,0.07171946728
+200-hour OL LAO AAA,Vietnam,fraction,0.07171946728
+200-hour OL LAO AAA,Myanmar,fraction,0.07171946728
+200-hour OL LAO AAA,Cambodia,fraction,0.07171946728
+200-hour OL LAO AAA,Laos,fraction,0.07171946728
+200-hour OL LAO AA,Thailand,fraction,0.07171946728
+200-hour OL LAO AA,Vietnam,fraction,0.07171946728
+200-hour OL LAO AA,Myanmar,fraction,0.07171946728
+200-hour OL LAO AA,Cambodia,fraction,0.07171946728
+200-hour OL LAO AA,Laos,fraction,0.07171946728
+200-hour OL LAO A,Thailand,fraction,0.07171946728
+200-hour OL LAO A,Vietnam,fraction,0.07171946728
+200-hour OL LAO A,Myanmar,fraction,0.07171946728
+200-hour OL LAO A,Cambodia,fraction,0.07171946728
+200-hour OL LAO A,Laos,fraction,0.07171946728
+200-hour OL MMR AAA,Thailand,fraction,0.07171946728
+200-hour OL MMR AAA,Vietnam,fraction,0.07171946728
+200-hour OL MMR AAA,Myanmar,fraction,0.07171946728
+200-hour OL MMR AAA,Cambodia,fraction,0.07171946728
+200-hour OL MMR AAA,Laos,fraction,0.07171946728
+200-hour OL MMR AA,Thailand,fraction,0.07171946728
+200-hour OL MMR AA,Vietnam,fraction,0.07171946728
+200-hour OL MMR AA,Myanmar,fraction,0.07171946728
+200-hour OL MMR AA,Cambodia,fraction,0.07171946728
+200-hour OL MMR AA,Laos,fraction,0.07171946728
+200-hour OL MMR A,Thailand,fraction,0.07171946728
+200-hour OL MMR A,Vietnam,fraction,0.07171946728
+200-hour OL MMR A,Myanmar,fraction,0.07171946728
+200-hour OL MMR A,Cambodia,fraction,0.07171946728
+200-hour OL MMR A,Laos,fraction,0.07171946728
+200-hour OL THA AAA,Thailand,fraction,0.07171946728
+200-hour OL THA AAA,Vietnam,fraction,0.07171946728
+200-hour OL THA AAA,Myanmar,fraction,0.07171946728
+200-hour OL THA AAA,Cambodia,fraction,0.07171946728
+200-hour OL THA AAA,Laos,fraction,0.07171946728
+200-hour OL THA AA,Thailand,fraction,0.07171946728
+200-hour OL THA AA,Vietnam,fraction,0.07171946728
+200-hour OL THA AA,Myanmar,fraction,0.07171946728
+200-hour OL THA AA,Cambodia,fraction,0.07171946728
+200-hour OL THA AA,Laos,fraction,0.07171946728
+200-hour OL THA A,Thailand,fraction,0.07171946728
+200-hour OL THA A,Vietnam,fraction,0.07171946728
+200-hour OL THA A,Myanmar,fraction,0.07171946728
+200-hour OL THA A,Cambodia,fraction,0.07171946728
+200-hour OL THA A,Laos,fraction,0.07171946728
+200-hour OL VNM AAA,Thailand,fraction,0.07171946728
+200-hour OL VNM AAA,Vietnam,fraction,0.07171946728
+200-hour OL VNM AAA,Myanmar,fraction,0.07171946728
+200-hour OL VNM AAA,Cambodia,fraction,0.07171946728
+200-hour OL VNM AAA,Laos,fraction,0.07171946728
+200-hour OL VNM AA,Thailand,fraction,0.07171946728
+200-hour OL VNM AA,Vietnam,fraction,0.07171946728
+200-hour OL VNM AA,Myanmar,fraction,0.07171946728
+200-hour OL VNM AA,Cambodia,fraction,0.07171946728
+200-hour OL VNM AA,Laos,fraction,0.07171946728
+200-hour OL VNM A,Thailand,fraction,0.07171946728
+200-hour OL VNM A,Vietnam,fraction,0.07171946728
+200-hour OL VNM A,Myanmar,fraction,0.07171946728
+200-hour OL VNM A,Cambodia,fraction,0.07171946728
+200-hour OL VNM A,Laos,fraction,0.07171946728

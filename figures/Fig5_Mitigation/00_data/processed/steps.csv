@@ -1,0 +1,28 @@
+step,strategy,from_scenario,to_scenario,group,delta_bnUSD
+1,Public-private partnership,CONSTRAINED,PPP,BESS,-18.25544726356661
+1,Public-private partnership,CONSTRAINED,PPP,Coal,-0.21814679341341048
+1,Public-private partnership,CONSTRAINED,PPP,Gas,-10.90079909321421
+1,Public-private partnership,CONSTRAINED,PPP,Hydro,0.0
+1,Public-private partnership,CONSTRAINED,PPP,Other,0.07748616450091284
+1,Public-private partnership,CONSTRAINED,PPP,PHS,16.60680422357337
+1,Public-private partnership,CONSTRAINED,PPP,Solar,0.905424277898419
+1,Public-private partnership,CONSTRAINED,PPP,Transmission,7.958078640513122e-13
+1,Public-private partnership,CONSTRAINED,PPP,Wind,4.0895866274534
+2,De-risking,PPP,PPP_derisk,BESS,-0.7294397288428343
+2,De-risking,PPP,PPP_derisk,Coal,0.07030237882588608
+2,De-risking,PPP,PPP_derisk,Gas,-0.5849347648639878
+2,De-risking,PPP,PPP_derisk,Hydro,0.0
+2,De-risking,PPP,PPP_derisk,Other,0.0003201652352942119
+2,De-risking,PPP,PPP_derisk,PHS,-0.7691513529020995
+2,De-risking,PPP,PPP_derisk,Solar,0.26716240183071704
+2,De-risking,PPP,PPP_derisk,Transmission,0.0
+2,De-risking,PPP,PPP_derisk,Wind,0.017986205365247088
+3,Regional development finance,PPP_derisk,MITIGATION,BESS,-10.582659101543292
+3,Regional development finance,PPP_derisk,MITIGATION,Coal,1.8839205756700323
+3,Regional development finance,PPP_derisk,MITIGATION,Gas,-6.429840531410321
+3,Regional development finance,PPP_derisk,MITIGATION,Hydro,0.0
+3,Regional development finance,PPP_derisk,MITIGATION,Other,-0.7864964118417763
+3,Regional development finance,PPP_derisk,MITIGATION,PHS,10.510556893796828
+3,Regional development finance,PPP_derisk,MITIGATION,Solar,3.362225176257823
+3,Regional development finance,PPP_derisk,MITIGATION,Transmission,0.0
+3,Regional development finance,PPP_derisk,MITIGATION,Wind,-1.3957387648226245

@@ -1,0 +1,9 @@
+zone1,zone2,commission_year,unit,value
+Thailand,Cambodia,2024,MW,120
+Thailand,Laos,2024,MW,2205
+Vietnam,Cambodia,2024,MW,400
+Vietnam,Laos,2024,MW,248
+Cambodia,Thailand,2024,MW,120
+Cambodia,Vietnam,2024,MW,400
+Laos,Thailand,2024,MW,2205
+Laos,Vietnam,2024,MW,248

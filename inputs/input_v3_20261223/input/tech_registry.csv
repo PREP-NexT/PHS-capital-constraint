@@ -1,0 +1,172 @@
+tech,name,carrier,is_storage
+SmallHydro,SmallHydro,small_hydro,False
+Geothermal,Geothermal,geothermal,False
+Coal,Coal,coal,False
+Gas,Gas,gas,False
+Bioenergy,Bioenergy,biomass,False
+SolarPV,SolarPV,solar,False
+OnshoreWind,OnshoreWind,wind,False
+1-hour Battery,1-hour Battery,battery,True
+2-hour Battery,2-hour Battery,battery,True
+4-hour Battery,4-hour Battery,battery,True
+6-hour PSH,6-hour PSH,pumped_hydro,True
+18-hour PSH,18-hour PSH,pumped_hydro,True
+OffshoreWind_Fixed,OffshoreWind_Fixed,wind,False
+OffshoreWind_Floating,OffshoreWind_Floating,wind,False
+6-hour CL VNM A,6-hour CL VNM A,pumped_hydro,True
+18-hour CL LAO AA,18-hour CL LAO AA,pumped_hydro,True
+18-hour CL LAO A,18-hour CL LAO A,pumped_hydro,True
+18-hour CL MMR AA,18-hour CL MMR AA,pumped_hydro,True
+18-hour CL MMR A,18-hour CL MMR A,pumped_hydro,True
+18-hour CL THA AA,18-hour CL THA AA,pumped_hydro,True
+18-hour CL THA A,18-hour CL THA A,pumped_hydro,True
+18-hour CL VNM AA,18-hour CL VNM AA,pumped_hydro,True
+18-hour CL VNM A,18-hour CL VNM A,pumped_hydro,True
+50-hour CL LAO AAA,50-hour CL LAO AAA,pumped_hydro,True
+50-hour CL LAO AA,50-hour CL LAO AA,pumped_hydro,True
+50-hour CL LAO A,50-hour CL LAO A,pumped_hydro,True
+50-hour CL MMR AAA,50-hour CL MMR AAA,pumped_hydro,True
+50-hour CL MMR AA,50-hour CL MMR AA,pumped_hydro,True
+50-hour CL MMR A,50-hour CL MMR A,pumped_hydro,True
+50-hour CL THA AA,50-hour CL THA AA,pumped_hydro,True
+50-hour CL THA A,50-hour CL THA A,pumped_hydro,True
+50-hour CL VNM AAA,50-hour CL VNM AAA,pumped_hydro,True
+50-hour CL VNM AA,50-hour CL VNM AA,pumped_hydro,True
+50-hour CL VNM A,50-hour CL VNM A,pumped_hydro,True
+200-hour CL LAO AAA,200-hour CL LAO AAA,pumped_hydro,True
+200-hour CL LAO AA,200-hour CL LAO AA,pumped_hydro,True
+200-hour CL MMR AAA,200-hour CL MMR AAA,pumped_hydro,True
+200-hour CL MMR AA,200-hour CL MMR AA,pumped_hydro,True
+200-hour CL VNM AAA,200-hour CL VNM AAA,pumped_hydro,True
+200-hour CL VNM AA,200-hour CL VNM AA,pumped_hydro,True
+18-hour OL LAO AAA,18-hour OL LAO AAA,pumped_hydro,True
+18-hour OL LAO AA,18-hour OL LAO AA,pumped_hydro,True
+18-hour OL LAO A,18-hour OL LAO A,pumped_hydro,True
+18-hour OL MMR AAA,18-hour OL MMR AAA,pumped_hydro,True
+18-hour OL MMR AA,18-hour OL MMR AA,pumped_hydro,True
+18-hour OL MMR A,18-hour OL MMR A,pumped_hydro,True
+18-hour OL THA AAA,18-hour OL THA AAA,pumped_hydro,True
+18-hour OL THA AA,18-hour OL THA AA,pumped_hydro,True
+18-hour OL THA A,18-hour OL THA A,pumped_hydro,True
+18-hour OL VNM AAA,18-hour OL VNM AAA,pumped_hydro,True
+18-hour OL VNM AA,18-hour OL VNM AA,pumped_hydro,True
+18-hour OL VNM A,18-hour OL VNM A,pumped_hydro,True
+50-hour OL LAO AAA,50-hour OL LAO AAA,pumped_hydro,True
+50-hour OL LAO AA,50-hour OL LAO AA,pumped_hydro,True
+50-hour OL LAO A,50-hour OL LAO A,pumped_hydro,True
+50-hour OL MMR AAA,50-hour OL MMR AAA,pumped_hydro,True
+50-hour OL MMR AA,50-hour OL MMR AA,pumped_hydro,True
+50-hour OL MMR A,50-hour OL MMR A,pumped_hydro,True
+50-hour OL THA AAA,50-hour OL THA AAA,pumped_hydro,True
+50-hour OL THA AA,50-hour OL THA AA,pumped_hydro,True
+50-hour OL THA A,50-hour OL THA A,pumped_hydro,True
+50-hour OL VNM AAA,50-hour OL VNM AAA,pumped_hydro,True
+50-hour OL VNM AA,50-hour OL VNM AA,pumped_hydro,True
+50-hour OL VNM A,50-hour OL VNM A,pumped_hydro,True
+200-hour OL LAO AAA,200-hour OL LAO AAA,pumped_hydro,True
+200-hour OL LAO AA,200-hour OL LAO AA,pumped_hydro,True
+200-hour OL LAO A,200-hour OL LAO A,pumped_hydro,True
+200-hour OL MMR AAA,200-hour OL MMR AAA,pumped_hydro,True
+200-hour OL MMR AA,200-hour OL MMR AA,pumped_hydro,True
+200-hour OL MMR A,200-hour OL MMR A,pumped_hydro,True
+200-hour OL THA AAA,200-hour OL THA AAA,pumped_hydro,True
+200-hour OL THA AA,200-hour OL THA AA,pumped_hydro,True
+200-hour OL THA A,200-hour OL THA A,pumped_hydro,True
+200-hour OL VNM AAA,200-hour OL VNM AAA,pumped_hydro,True
+200-hour OL VNM AA,200-hour OL VNM AA,pumped_hydro,True
+200-hour OL VNM A,200-hour OL VNM A,pumped_hydro,True
+Hydro_1,Hydropower station 1 (Cambodia),hydro,False
+Hydro_2,Hydropower station 2 (Vietnam),hydro,False
+Hydro_5,Hydropower station 5 (Vietnam),hydro,False
+Hydro_8,Hydropower station 8 (Vietnam),hydro,False
+Hydro_17,Hydropower station 17 (Cambodia),hydro,False
+Hydro_19,Hydropower station 19 (Vietnam),hydro,False
+Hydro_26,Hydropower station 26 (Cambodia),hydro,False
+Hydro_27,Hydropower station 27 (Cambodia),hydro,False
+Hydro_30,Hydropower station 30 (Vietnam),hydro,False
+Hydro_35,Hydropower station 35 (Vietnam),hydro,False
+Hydro_37,Hydropower station 37 (Vietnam),hydro,False
+Hydro_38,Hydropower station 38 (Vietnam),hydro,False
+Hydro_41,Hydropower station 41 (Vietnam),hydro,False
+Hydro_46,Hydropower station 46 (Vietnam),hydro,False
+Hydro_50,Hydropower station 50 (Cambodia),hydro,False
+Hydro_71,Hydropower station 71 (Vietnam),hydro,False
+Hydro_81,Hydropower station 81 (Vietnam),hydro,False
+Hydro_99,Hydropower station 99 (Vietnam),hydro,False
+Hydro_110,Hydropower station 110 (Cambodia),hydro,False
+Hydro_128,Hydropower station 128 (Laos),hydro,False
+Hydro_129,Hydropower station 129 (Vietnam),hydro,False
+Hydro_139,Hydropower station 139 (Vietnam),hydro,False
+Hydro_140,Hydropower station 140 (Vietnam),hydro,False
+Hydro_143,Hydropower station 143 (Vietnam),hydro,False
+Hydro_144,Hydropower station 144 (Vietnam),hydro,False
+Hydro_161,Hydropower station 161 (Vietnam),hydro,False
+Hydro_163,Hydropower station 163 (Vietnam),hydro,False
+Hydro_164,Hydropower station 164 (Thailand),hydro,False
+Hydro_177,Hydropower station 177 (Laos),hydro,False
+Hydro_192,Hydropower station 192 (Vietnam),hydro,False
+Hydro_199,Hydropower station 199 (Thailand),hydro,False
+Hydro_209,Hydropower station 209 (Laos),hydro,False
+Hydro_211,Hydropower station 211 (Vietnam),hydro,False
+Hydro_214,Hydropower station 214 (Laos),hydro,False
+Hydro_215,Hydropower station 215 (Laos),hydro,False
+Hydro_230,Hydropower station 230 (Thailand),hydro,False
+Hydro_234,Hydropower station 234 (Vietnam),hydro,False
+Hydro_245,Hydropower station 245 (Laos),hydro,False
+Hydro_247,Hydropower station 247 (Vietnam),hydro,False
+Hydro_251,Hydropower station 251 (Laos),hydro,False
+Hydro_252,Hydropower station 252 (Laos),hydro,False
+Hydro_260,Hydropower station 260 (Vietnam),hydro,False
+Hydro_261,Hydropower station 261 (Vietnam),hydro,False
+Hydro_263,Hydropower station 263 (Vietnam),hydro,False
+Hydro_264,Hydropower station 264 (Vietnam),hydro,False
+Hydro_274,Hydropower station 274 (Vietnam),hydro,False
+Hydro_323,Hydropower station 323 (Thailand),hydro,False
+Hydro_336,Hydropower station 336 (Thailand),hydro,False
+Hydro_344,Hydropower station 344 (Laos),hydro,False
+Hydro_356,Hydropower station 356 (Laos),hydro,False
+Hydro_357,Hydropower station 357 (Laos),hydro,False
+Hydro_363,Hydropower station 363 (Laos),hydro,False
+Hydro_374,Hydropower station 374 (Laos),hydro,False
+Hydro_381,Hydropower station 381 (Laos),hydro,False
+Hydro_384,Hydropower station 384 (Laos),hydro,False
+Hydro_386,Hydropower station 386 (Laos),hydro,False
+Hydro_391,Hydropower station 391 (Myanmar),hydro,False
+Hydro_397,Hydropower station 397 (Laos),hydro,False
+Hydro_408,Hydropower station 408 (Laos),hydro,False
+Hydro_413,Hydropower station 413 (Vietnam),hydro,False
+Hydro_421,Hydropower station 421 (Laos),hydro,False
+Hydro_424,Hydropower station 424 (Vietnam),hydro,False
+Hydro_431,Hydropower station 431 (Myanmar),hydro,False
+Hydro_440,Hydropower station 440 (Laos),hydro,False
+Hydro_445,Hydropower station 445 (Myanmar),hydro,False
+Hydro_446,Hydropower station 446 (Myanmar),hydro,False
+Hydro_448,Hydropower station 448 (Vietnam),hydro,False
+Hydro_460,Hydropower station 460 (Laos),hydro,False
+Hydro_461,Hydropower station 461 (Laos),hydro,False
+Hydro_469,Hydropower station 469 (Laos),hydro,False
+Hydro_474,Hydropower station 474 (Laos),hydro,False
+Hydro_481,Hydropower station 481 (Vietnam),hydro,False
+Hydro_488,Hydropower station 488 (Vietnam),hydro,False
+Hydro_490,Hydropower station 490 (Laos),hydro,False
+Hydro_499,Hydropower station 499 (Vietnam),hydro,False
+Hydro_522,Hydropower station 522 (Laos),hydro,False
+Hydro_541,Hydropower station 541 (Laos),hydro,False
+Hydro_551,Hydropower station 551 (Vietnam),hydro,False
+Hydro_569,Hydropower station 569 (Vietnam),hydro,False
+Hydro_578,Hydropower station 578 (Vietnam),hydro,False
+Hydro_581,Hydropower station 581 (Vietnam),hydro,False
+Hydro_583,Hydropower station 583 (Myanmar),hydro,False
+Hydro_584,Hydropower station 584 (Laos),hydro,False
+Hydro_595,Hydropower station 595 (Vietnam),hydro,False
+Hydro_626,Hydropower station 626 (Laos),hydro,False
+Hydro_627,Hydropower station 627 (Vietnam),hydro,False
+Hydro_661,Hydropower station 661 (Vietnam),hydro,False
+Hydro_675,Hydropower station 675 (Vietnam),hydro,False
+Hydro_678,Hydropower station 678 (Vietnam),hydro,False
+Hydro_718,Hydropower station 718 (Vietnam),hydro,False
+Hydro_742,Hydropower station 742 (Vietnam),hydro,False
+Hydro_769,Hydropower station 769 (Myanmar),hydro,False
+Hydro_797,Hydropower station 797 (Myanmar),hydro,False
+Hydro_803,Hydropower station 803 (Myanmar),hydro,False
+Hydro_904,Hydropower station 904 (Thailand),hydro,False
